@@ -1,0 +1,2750 @@
+description,labels,sentiment
+grinning face,label_2,0.498279065
+smiling face with open mouth,label_2,0.554463983
+winking face,label_1,0.528747499
+robot face,label_1,0.659322262
+father christmas,label_1,0.650914669
+father christmas,label_1,0.650914669
+father christmas,label_1,0.650914669
+father christmas,label_1,0.650914669
+father christmas,label_1,0.650914669
+mother christmas,label_1,0.682388067
+mother christmas,label_1,0.682388067
+mother christmas,label_1,0.682388067
+mother christmas,label_1,0.682388067
+mother christmas,label_1,0.682388067
+smiling cat face with open mouth,label_1,0.523080409
+mother christmas,label_1,0.682388067
+superhero,label_2,0.601444185
+superhero,label_2,0.601444185
+superhero,label_2,0.601444185
+superhero,label_2,0.601444185
+superhero,label_2,0.601444185
+superhero,label_2,0.601444185
+man superhero,label_1,0.71017158
+man superhero light skin tone,label_1,0.886631608
+man superhero medium light skin tone,label_1,0.889599085
+grinning cat face with smiling eyes,label_2,0.842004776
+man superhero medium skin tone,label_1,0.890868902
+man superhero dark skin tone,label_1,0.893701434
+man superhero medium dark skin tone,label_1,0.898940504
+woman superhero,label_1,0.762512386
+woman superhero light skin tone,label_1,0.895122766
+woman superhero medium light skin tone,label_1,0.893129706
+woman superhero medium skin tone,label_1,0.895707309
+woman superhero dark skin tone,label_1,0.904615879
+woman superhero medium dark skin tone,label_1,0.90568918
+supervillain,label_1,0.694768488
+cat face with tears of joy,label_2,0.86688602
+supervillain,label_1,0.694768488
+supervillain,label_1,0.694768488
+supervillain,label_1,0.694768488
+supervillain,label_1,0.694768488
+supervillain,label_1,0.694768488
+man supervillain,label_1,0.758456469
+man supervillain light skin tone,label_1,0.88153857
+man supervillain medium light skin tone,label_1,0.882990241
+man supervillain medium skin tone,label_1,0.878310263
+man supervillain medium dark skin tone,label_1,0.889518797
+smiling cat face with heart shaped eyes,label_2,0.780055225
+man supervillain dark skin tone,label_1,0.878668249
+woman supervillain,label_1,0.683106661
+woman supervillain light skin tone,label_1,0.8931005
+woman supervillain medium light skin tone,label_1,0.893625259
+woman supervillain medium skin tone,label_1,0.888256669
+woman supervillain medium dark skin tone,label_1,0.900067866
+woman supervillain dark skin tone,label_1,0.885972857
+mage,label_1,0.590059161
+mage,label_1,0.590059161
+mage,label_1,0.590059161
+cat face with wry smile,label_1,0.515991926
+mage,label_1,0.590059161
+mage,label_1,0.590059161
+mage,label_1,0.590059161
+man mage,label_1,0.706553698
+man mage light skin tone,label_1,0.815599322
+man mage medium light skin tone,label_1,0.824462175
+man mage medium skin tone,label_1,0.82442373
+man mage medium dark skin tone,label_1,0.844279289
+man mage dark skin tone,label_1,0.845220208
+woman mage,label_1,0.804060519
+kissing cat face with closed eyes,label_1,0.748147488
+woman mage light skin tone,label_1,0.800333798
+woman mage medium light skin tone,label_1,0.838986337
+woman mage medium skin tone,label_1,0.832223415
+woman mage medium dark skin tone,label_1,0.860457957
+woman mage dark skin tone,label_1,0.8489604
+fairy,label_1,0.464358926
+fairy,label_1,0.464358926
+fairy,label_1,0.464358926
+fairy,label_1,0.464358926
+fairy,label_1,0.464358926
+weary cat face,label_1,0.564688683
+fairy,label_1,0.464358926
+man fairy,label_1,0.789241731
+man fairy light skin tone,label_1,0.82571429
+man fairy medium light skin tone,label_1,0.850699723
+man fairy medium skin tone,label_1,0.86077863
+man fairy medium dark skin tone,label_1,0.872180641
+man fairy dark skin tone,label_1,0.864128709
+woman fairy,label_1,0.857766032
+woman fairy light skin tone,label_1,0.83712846
+woman fairy medium light skin tone,label_1,0.85638082
+crying cat face,label_0,0.51780659
+woman fairy medium skin tone,label_1,0.875552416
+woman fairy medium dark skin tone,label_1,0.884126961
+woman fairy dark skin tone,label_1,0.885835767
+vampire,label_1,0.526860416
+vampire,label_1,0.526860416
+vampire,label_1,0.526860416
+vampire,label_1,0.526860416
+vampire,label_1,0.526860416
+vampire,label_1,0.526860416
+man vampire,label_1,0.709780455
+pouting cat face,label_1,0.707383931
+man vampire light skin tone,label_1,0.826842725
+man vampire medium light skin tone,label_1,0.829368174
+man vampire medium skin tone,label_1,0.842835963
+man vampire medium dark skin tone,label_1,0.852021039
+man vampire dark skin tone,label_1,0.837737083
+woman vampire,label_1,0.756484628
+woman vampire light skin tone,label_1,0.832646072
+woman vampire medium light skin tone,label_1,0.838512123
+woman vampire medium skin tone,label_1,0.853415728
+woman vampire medium dark skin tone,label_1,0.866416097
+smiling face with smiling eyes,label_2,0.913830638
+see no evil monkey,label_0,0.591932952
+woman vampire dark skin tone,label_1,0.856673777
+merperson,label_1,0.656840324
+merperson,label_1,0.656840324
+merperson,label_1,0.656840324
+merperson,label_1,0.656840324
+merperson,label_1,0.656840324
+merperson,label_1,0.656840324
+merman,label_1,0.597111702
+merman light skin tone,label_1,0.802326679
+merman medium light skin tone,label_1,0.833544016
+hear no evil monkey,label_0,0.490341485
+merman medium skin tone,label_1,0.822056055
+merman medium dark skin tone,label_1,0.844818532
+merman dark skin tone,label_1,0.817706704
+merwoman,label_1,0.711361825
+merwoman light skin tone,label_1,0.862956882
+merwoman medium light skin tone,label_1,0.865873694
+merwoman medium skin tone,label_1,0.860070944
+merwoman medium dark skin tone,label_1,0.880510092
+merwoman dark skin tone,label_1,0.879038572
+elf,label_1,0.521016002
+speak no evil monkey,label_0,0.659402549
+elf,label_1,0.521016002
+elf,label_1,0.521016002
+elf,label_1,0.521016002
+elf,label_1,0.521016002
+elf,label_1,0.521016002
+man elf,label_1,0.663273752
+man elf light skin tone,label_1,0.802447319
+man elf medium light skin tone,label_1,0.812452912
+man elf medium skin tone,label_1,0.822303474
+man elf medium dark skin tone,label_1,0.833798409
+kiss mark,label_1,0.786716878
+man elf dark skin tone,label_1,0.828698456
+woman elf,label_1,0.76030606
+woman elf light skin tone,label_1,0.798103333
+woman elf medium light skin tone,label_1,0.807658553
+woman elf medium skin tone,label_1,0.816963017
+woman elf medium dark skin tone,label_1,0.837036133
+woman elf dark skin tone,label_1,0.841954589
+genie,label_1,0.534838974
+man genie,label_1,0.632359862
+woman genie,label_1,0.78933531
+love letter,label_1,0.552795529
+zombie,label_1,0.62160641
+man zombie,label_1,0.621063411
+woman zombie,label_0,0.490145266
+face massage,label_1,0.858572781
+face massage,label_1,0.858572781
+face massage,label_1,0.858572781
+face massage,label_1,0.858572781
+face massage,label_1,0.858572781
+face massage,label_1,0.858572781
+man getting face massage,label_1,0.870409608
+heart with arrow,label_1,0.798421264
+man getting face massage type 1 2,label_1,0.861302555
+man getting face massage type 3,label_1,0.853665948
+man getting face massage type 4,label_1,0.872644007
+man getting face massage type 5,label_1,0.843970895
+man getting face massage type 6,label_1,0.870843053
+woman getting face massage,label_1,0.893371761
+woman getting face massage type 1 2,label_1,0.88906467
+woman getting face massage type 3,label_1,0.881430566
+woman getting face massage type 4,label_1,0.900318146
+woman getting face massage type 5,label_1,0.871007442
+heart with ribbon,label_1,0.816659987
+woman getting face massage type 6,label_1,0.893631101
+haircut,label_1,0.735395551
+haircut,label_1,0.735395551
+haircut,label_1,0.735395551
+haircut,label_1,0.735395551
+haircut,label_1,0.735395551
+haircut,label_1,0.735395551
+man getting haircut,label_1,0.826588631
+man getting haircut type 1 2,label_1,0.795368671
+man getting haircut type 3,label_1,0.788312674
+sparkling heart,label_2,0.671045482
+man getting haircut type 4,label_1,0.817033291
+man getting haircut type 5,label_1,0.757908165
+man getting haircut type 6,label_1,0.80526042
+woman getting haircut,label_1,0.845335364
+woman getting haircut type 1 2,label_1,0.811145484
+woman getting haircut type 3,label_1,0.804323792
+woman getting haircut type 4,label_1,0.826715946
+woman getting haircut type 5,label_1,0.76207155
+woman getting haircut type 6,label_1,0.806510508
+pedestrian,label_1,0.63329649
+growing heart,label_2,0.730918825
+pedestrian,label_1,0.63329649
+pedestrian,label_1,0.63329649
+pedestrian,label_1,0.63329649
+pedestrian,label_1,0.63329649
+pedestrian,label_1,0.63329649
+man walking,label_1,0.719871759
+man walking type 1 2,label_1,0.781704724
+man walking type 3,label_1,0.803869843
+man walking type 4,label_1,0.794471681
+man walking type 5,label_1,0.779329181
+beating heart,label_2,0.533509433
+man walking type 6,label_1,0.799448609
+woman walking,label_1,0.78797549
+woman walking type 1 2,label_1,0.810806751
+woman walking type 3,label_1,0.806899846
+woman walking type 4,label_1,0.815459847
+woman walking type 5,label_1,0.776426136
+woman walking type 6,label_1,0.79861027
+runner,label_1,0.478425413
+runner,label_1,0.478425413
+runner,label_1,0.478425413
+smiling face with halo,label_2,0.713017166
+revolving hearts,label_2,0.566155493
+runner,label_1,0.478425413
+runner,label_1,0.478425413
+runner,label_1,0.478425413
+man running,label_1,0.715440989
+man running type 1 2,label_1,0.832649827
+man running type 3,label_1,0.822541416
+man running type 4,label_1,0.818101466
+man running type 5,label_1,0.823247492
+man running type 6,label_1,0.845222533
+woman running,label_1,0.815613985
+two hearts,label_1,0.655315459
+woman running type 1 2,label_1,0.869523704
+woman running type 3,label_1,0.867684782
+woman running type 4,label_1,0.871192694
+woman running type 5,label_1,0.864064634
+woman running type 6,label_1,0.881198227
+dancer,label_1,0.670706689
+dancer,label_1,0.670706689
+dancer,label_1,0.670706689
+dancer,label_1,0.670706689
+dancer,label_1,0.670706689
+heart decoration,label_1,0.681667089
+dancer,label_1,0.670706689
+man dancing,label_1,0.778938472
+man dancing,label_1,0.778938472
+man dancing,label_1,0.778938472
+man dancing,label_1,0.778938472
+man dancing,label_1,0.778938472
+man dancing,label_1,0.778938472
+man in business suit levitating,label_1,0.827585459
+man in business suit levitating,label_1,0.827585459
+man in business suit levitating,label_1,0.827585459
+heavy heart exclamation mark ornament,label_1,0.696362019
+man in business suit levitating,label_1,0.827585459
+man in business suit levitating,label_1,0.827585459
+man in business suit levitating,label_1,0.827585459
+woman with bunny ears,label_1,0.819229186
+men with bunny ears partying,label_1,0.705628753
+women with bunny ears partying,label_1,0.715931773
+person in steamy room,label_1,0.856624007
+person in steamy room,label_1,0.856624007
+person in steamy room,label_1,0.856624007
+person in steamy room,label_1,0.856624007
+broken heart,label_0,0.757627726
+person in steamy room,label_1,0.856624007
+person in steamy room,label_1,0.856624007
+man in steamy room,label_1,0.820643961
+man in steamy room light skin tone,label_1,0.864032865
+man in steamy room medium light skin tone,label_1,0.878415406
+man in steamy room medium skin tone,label_1,0.871288955
+man in steamy room medium dark skin tone,label_1,0.887825549
+man in steamy room dark skin tone,label_1,0.885889292
+woman in steamy room,label_1,0.842519045
+woman in steamy room light skin tone,label_1,0.886825383
+heavy black heart,label_1,0.746070504
+woman in steamy room medium light skin tone,label_1,0.89041692
+woman in steamy room medium skin tone,label_1,0.885876596
+woman in steamy room medium dark skin tone,label_1,0.900109291
+woman in steamy room dark skin tone,label_1,0.898512006
+person climbing,label_1,0.779120982
+person climbing,label_1,0.779120982
+person climbing,label_1,0.779120982
+person climbing,label_1,0.779120982
+person climbing,label_1,0.779120982
+person climbing,label_1,0.779120982
+orange heart,label_1,0.47540012
+man climbing,label_1,0.752917945
+man climbing light skin tone,label_1,0.796647549
+man climbing medium light skin tone,label_1,0.875793457
+man climbing medium skin tone,label_1,0.874479592
+man climbing medium dark skin tone,label_1,0.895955205
+man climbing dark skin tone,label_1,0.857853174
+woman climbing,label_1,0.747086704
+woman climbing light skin tone,label_1,0.773352265
+woman climbing medium light skin tone,label_1,0.865435719
+woman climbing medium skin tone,label_1,0.867239296
+yellow heart,label_1,0.483850092
+woman climbing medium dark skin tone,label_1,0.894840598
+woman climbing dark skin tone,label_1,0.843499184
+fencer,label_1,0.609124601
+horse racing,label_1,0.714506686
+horse racing,label_1,0.714506686
+horse racing,label_1,0.714506686
+horse racing,label_1,0.714506686
+horse racing,label_1,0.714506686
+horse racing,label_1,0.714506686
+skier,label_1,0.648837268
+green heart,label_2,0.616395414
+snowboarder,label_1,0.771756232
+golfer,label_1,0.590951443
+golfer,label_1,0.590951443
+golfer,label_1,0.590951443
+golfer,label_1,0.590951443
+golfer,label_1,0.590951443
+golfer,label_1,0.590951443
+man golfing,label_1,0.863821447
+man golfing type 1 2,label_1,0.906940579
+man golfing type 3,label_1,0.898925841
+blue heart,label_2,0.572804153
+man golfing type 4,label_1,0.910500526
+man golfing type 5,label_1,0.888986409
+man golfing type 6,label_1,0.903686404
+woman golfing,label_1,0.871385634
+woman golfing type 1 2,label_1,0.90422076
+woman golfing type 3,label_1,0.894829452
+woman golfing type 4,label_1,0.910949349
+woman golfing type 5,label_1,0.882292449
+woman golfing type 6,label_1,0.897208333
+surfer,label_1,0.755658507
+smiling face with smiling eyes and three hearts,label_2,0.916274428
+purple heart,label_2,0.770566702
+surfer,label_1,0.755658507
+surfer,label_1,0.755658507
+surfer,label_1,0.755658507
+surfer,label_1,0.755658507
+surfer,label_1,0.755658507
+man surfing,label_1,0.795161605
+man surfing type 1 2,label_1,0.85519129
+man surfing type 3,label_1,0.851145267
+man surfing type 4,label_1,0.859378695
+man surfing type 5,label_1,0.838574827
+black heart,label_1,0.627195656
+man surfing type 6,label_1,0.858505368
+woman surfing,label_1,0.821816385
+woman surfing type 1 2,label_1,0.853372455
+woman surfing type 3,label_1,0.846504927
+woman surfing type 4,label_1,0.862253487
+woman surfing type 5,label_1,0.82279259
+woman surfing type 6,label_1,0.849485576
+rowboat,label_1,0.660533488
+rowboat,label_1,0.660533488
+rowboat,label_1,0.660533488
+hundred points symbol,label_1,0.84066081
+rowboat,label_1,0.660533488
+rowboat,label_1,0.660533488
+rowboat,label_1,0.660533488
+man rowing boat,label_1,0.821784019
+man rowing boat type 1 2,label_1,0.890358031
+man rowing boat type 3,label_1,0.884156406
+man rowing boat type 4,label_1,0.882952452
+man rowing boat type 5,label_1,0.877151072
+man rowing boat type 6,label_1,0.888137817
+woman rowing boat,label_1,0.863827586
+anger symbol,label_1,0.652695417
+woman rowing boat type 1 2,label_1,0.910081029
+woman rowing boat type 3,label_1,0.903635859
+woman rowing boat type 4,label_1,0.905698657
+woman rowing boat type 5,label_1,0.898565233
+woman rowing boat type 6,label_1,0.907287419
+swimmer,label_1,0.723986685
+swimmer,label_1,0.723986685
+swimmer,label_1,0.723986685
+swimmer,label_1,0.723986685
+swimmer,label_1,0.723986685
+collision symbol,label_1,0.779898226
+swimmer,label_1,0.723986685
+man swimming,label_1,0.795493424
+man swimming type 1 2,label_1,0.882213116
+man swimming type 3,label_1,0.873131394
+man swimming type 4,label_1,0.878570676
+man swimming type 5,label_1,0.867867887
+man swimming type 6,label_1,0.884783149
+woman swimming,label_1,0.823624253
+woman swimming type 1 2,label_1,0.891190231
+woman swimming type 3,label_1,0.888224006
+dizzy symbol,label_1,0.657186449
+woman swimming type 4,label_1,0.895328522
+woman swimming type 5,label_1,0.880897403
+woman swimming type 6,label_1,0.895407677
+person with ball,label_1,0.802902818
+person with ball,label_1,0.802902818
+person with ball,label_1,0.802902818
+person with ball,label_1,0.802902818
+person with ball,label_1,0.802902818
+person with ball,label_1,0.802902818
+man with ball,label_1,0.735417962
+splashing sweat symbol,label_1,0.700796723
+man with ball type 1 2,label_1,0.847125769
+man with ball type 3,label_1,0.824537992
+man with ball type 4,label_1,0.825035334
+man with ball type 5,label_1,0.815230668
+man with ball type 6,label_1,0.842477202
+woman with ball,label_1,0.804035902
+woman with ball type 1 2,label_1,0.879908562
+woman with ball type 3,label_1,0.843769431
+woman with ball type 4,label_1,0.863677025
+woman with ball type 6,label_1,0.875695884
+dash symbol,label_1,0.678894818
+woman with ball type 5,label_1,0.852204561
+weight lifter,label_1,0.797198713
+weight lifter,label_1,0.797198713
+weight lifter,label_1,0.797198713
+weight lifter,label_1,0.797198713
+weight lifter,label_1,0.797198713
+weight lifter,label_1,0.797198713
+man weight lifting,label_1,0.835531473
+man weight lifting type 1 2,label_1,0.888708055
+man weight lifting type 3,label_1,0.870895028
+hole,label_0,0.548037291
+man weight lifting type 4,label_1,0.876045525
+man weight lifting type 5,label_1,0.862375617
+man weight lifting type 6,label_1,0.879241526
+woman weight lifting,label_1,0.847070754
+woman weight lifting type 1 2,label_1,0.896908283
+woman weight lifting type 3,label_1,0.886282802
+woman weight lifting type 4,label_1,0.890827298
+woman weight lifting type 5,label_1,0.878821611
+woman weight lifting type 6,label_1,0.891406715
+bicyclist,label_1,0.74894172
+bomb,label_1,0.4543643
+bicyclist,label_1,0.74894172
+bicyclist,label_1,0.74894172
+bicyclist,label_1,0.74894172
+bicyclist,label_1,0.74894172
+bicyclist,label_1,0.74894172
+man biking,label_1,0.735439181
+man biking type 1 2,label_1,0.840145409
+man biking type 3,label_1,0.829231262
+man biking type 4,label_1,0.839218795
+man biking type 5,label_1,0.82471025
+smiling face with heart shaped eyes,label_2,0.865525723
+speech balloon,label_1,0.726343513
+man biking type 6,label_1,0.852550745
+woman biking,label_1,0.807660222
+woman biking type 1 2,label_1,0.854534507
+woman biking type 3,label_1,0.845258832
+woman biking type 4,label_1,0.864554822
+woman biking type 5,label_1,0.83491081
+woman biking type 6,label_1,0.862852335
+mountain bicyclist,label_1,0.865710378
+mountain bicyclist,label_1,0.865710378
+mountain bicyclist,label_1,0.865710378
+eye in speech bubble,label_1,0.767373145
+mountain bicyclist,label_1,0.865710378
+mountain bicyclist,label_1,0.865710378
+mountain bicyclist,label_1,0.865710378
+man mountain biking,label_1,0.83612299
+man mountain biking type 1 2,label_1,0.889488697
+man mountain biking type 3,label_1,0.884139597
+man mountain biking type 4,label_1,0.895380795
+man mountain biking type 5,label_1,0.8826074
+man mountain biking type 6,label_1,0.894203424
+woman mountain biking,label_1,0.850740612
+left speech bubble,label_1,0.602703452
+woman mountain biking type 1 2,label_1,0.898327112
+woman mountain biking type 3,label_1,0.889083743
+woman mountain biking type 4,label_1,0.904763103
+woman mountain biking type 5,label_1,0.890533388
+woman mountain biking type 6,label_1,0.900263846
+person doing cartwheel,label_1,0.857987046
+person doing cartwheel,label_1,0.857987046
+person doing cartwheel,label_1,0.857987046
+person doing cartwheel,label_1,0.857987046
+person doing cartwheel,label_1,0.857987046
+right anger bubble,label_0,0.66038388
+person doing cartwheel,label_1,0.857987046
+man doing cartwheel,label_1,0.841210186
+man doing cartwheel type 1 2,label_1,0.893318355
+man doing cartwheel type 3,label_1,0.892032802
+man doing cartwheel type 4,label_1,0.895797431
+man doing cartwheel type 5,label_1,0.883729219
+man doing cartwheel type 6,label_1,0.898246109
+woman doing cartwheel,label_1,0.863393724
+woman doing cartwheel type 1 2,label_1,0.901413083
+woman doing cartwheel type 3,label_1,0.900628805
+thought balloon,label_1,0.766852856
+woman doing cartwheel type 4,label_1,0.906284869
+woman doing cartwheel type 5,label_1,0.89192754
+woman doing cartwheel type 6,label_1,0.905302167
+wrestlers,label_1,0.764062047
+men wrestling,label_1,0.819315434
+women wrestling,label_1,0.838724911
+water polo,label_1,0.740257204
+water polo,label_1,0.740257204
+water polo,label_1,0.740257204
+water polo,label_1,0.740257204
+sleeping symbol,label_1,0.702702999
+water polo,label_1,0.740257204
+water polo,label_1,0.740257204
+man playing water polo,label_1,0.820741951
+man playing water polo type 1 2,label_1,0.879366636
+man playing water polo type 3,label_1,0.865834296
+man playing water polo type 4,label_1,0.877907336
+man playing water polo type 5,label_1,0.857622743
+man playing water polo type 6,label_1,0.871856809
+woman playing water polo,label_1,0.845077693
+woman playing water polo type 1 2,label_1,0.89524281
+waving hand sign,label_1,0.752726078
+woman playing water polo type 3,label_1,0.874714196
+woman playing water polo type 4,label_1,0.888583243
+woman playing water polo type 5,label_1,0.869264901
+woman playing water polo type 6,label_1,0.885466814
+handball,label_1,0.68211019
+handball,label_1,0.68211019
+handball,label_1,0.68211019
+handball,label_1,0.68211019
+handball,label_1,0.68211019
+handball,label_1,0.68211019
+waving hand sign,label_1,0.752726078
+man playing handball,label_1,0.84182477
+man playing handball type 1 2,label_1,0.85256958
+man playing handball type 3,label_1,0.86084491
+man playing handball type 4,label_1,0.876169205
+man playing handball type 5,label_1,0.83813709
+man playing handball type 6,label_1,0.864065707
+woman playing handball,label_1,0.857398629
+woman playing handball type 1 2,label_1,0.875255764
+woman playing handball type 3,label_1,0.875235617
+woman playing handball type 4,label_1,0.894146681
+waving hand sign,label_1,0.752726078
+woman playing handball type 5,label_1,0.837729454
+woman playing handball type 6,label_1,0.86967957
+juggling,label_1,0.643549681
+juggling,label_1,0.643549681
+juggling,label_1,0.643549681
+juggling,label_1,0.643549681
+juggling,label_1,0.643549681
+juggling,label_1,0.643549681
+man juggling,label_1,0.698197901
+man juggling type 1 2,label_1,0.815692902
+waving hand sign,label_1,0.752726078
+man juggling type 3,label_1,0.829345703
+man juggling type 4,label_1,0.832735419
+man juggling type 5,label_1,0.829150438
+man juggling type 6,label_1,0.844934762
+woman juggling,label_1,0.797822356
+woman juggling type 1 2,label_1,0.843892395
+woman juggling type 3,label_1,0.857446492
+woman juggling type 4,label_1,0.865796328
+woman juggling type 5,label_1,0.854244709
+woman juggling type 6,label_1,0.866605639
+grinning face with star eyes,label_2,0.724944532
+waving hand sign,label_1,0.752726078
+person in lotus position,label_1,0.86002928
+person in lotus position,label_1,0.86002928
+person in lotus position,label_1,0.86002928
+person in lotus position,label_1,0.86002928
+person in lotus position,label_1,0.86002928
+person in lotus position,label_1,0.86002928
+man in lotus position,label_1,0.858708143
+man in lotus position light skin tone,label_1,0.894891977
+man in lotus position medium light skin tone,label_1,0.902258813
+man in lotus position medium skin tone,label_1,0.904144168
+waving hand sign,label_1,0.752726078
+man in lotus position medium dark skin tone,label_1,0.912888885
+man in lotus position dark skin tone,label_1,0.899080992
+woman in lotus position,label_1,0.88473326
+woman in lotus position light skin tone,label_1,0.899278283
+woman in lotus position medium light skin tone,label_1,0.901547492
+woman in lotus position medium skin tone,label_1,0.906668425
+woman in lotus position medium dark skin tone,label_1,0.91558677
+woman in lotus position dark skin tone,label_1,0.904552102
+bath,label_1,0.484294802
+bath,label_1,0.484294802
+raised back of hand,label_1,0.546697378
+bath,label_1,0.484294802
+bath,label_1,0.484294802
+bath,label_1,0.484294802
+bath,label_1,0.484294802
+sleeping accommodation,label_1,0.676759958
+two women holding hands,label_1,0.872126043
+man and woman holding hands,label_1,0.86382401
+two men holding hands,label_1,0.854495347
+kiss,label_1,0.560343862
+kiss woman man,label_1,0.73649174
+raised back of hand,label_1,0.546697378
+kiss man man,label_1,0.652846873
+kiss woman woman,label_1,0.804563284
+couple with heart,label_1,0.616173685
+couple with heart woman man,label_1,0.819740772
+couple with heart man man,label_1,0.678293884
+couple with heart woman woman,label_1,0.803272069
+family man woman boy,label_1,0.754664004
+family man woman girl,label_1,0.78187108
+family man woman girl boy,label_1,0.777117133
+family man woman boy boy,label_1,0.767141521
+raised back of hand,label_1,0.546697378
+family man woman girl girl,label_1,0.78425312
+family man man boy,label_1,0.751666188
+family man man girl,label_1,0.787920654
+family man man girl boy,label_1,0.795670629
+family man man boy boy,label_1,0.736057341
+family man man girl girl,label_1,0.80607748
+family woman woman boy,label_1,0.821302474
+family woman woman girl,label_1,0.842377901
+family woman woman girl boy,label_1,0.824376404
+family woman woman boy boy,label_1,0.796414554
+raised back of hand,label_1,0.546697378
+family woman woman girl girl,label_1,0.83119446
+family,label_1,0.541414797
+family man boy,label_1,0.680986047
+family man boy boy,label_1,0.721717119
+family man girl,label_1,0.742081106
+family man girl boy,label_1,0.758957744
+family man girl girl,label_1,0.772322536
+family woman boy,label_1,0.787172854
+family woman boy boy,label_1,0.779781461
+family woman girl,label_1,0.822490335
+raised back of hand,label_1,0.546697378
+family woman girl boy,label_1,0.792089999
+family woman girl girl,label_1,0.816720188
+speaking head in silhouette,label_1,0.74605459
+bust in silhouette,label_1,0.731638491
+busts in silhouette,label_1,0.730927885
+footprints,label_1,0.667374313
+monkey face,label_0,0.543463826
+monkey,label_0,0.67151016
+gorilla,label_1,0.576893032
+dog face,label_1,0.551980615
+raised back of hand,label_1,0.546697378
+dog,label_1,0.585945368
+poodle,label_1,0.521596134
+wolf face,label_1,0.596518099
+fox face,label_1,0.689848065
+raccoon,label_1,0.594549954
+cat face,label_1,0.653682292
+cat,label_1,0.543980837
+lion face,label_1,0.663227797
+tiger face,label_1,0.736057818
+tiger,label_1,0.610779107
+raised hand with fingers splayed,label_1,0.873408377
+leopard,label_1,0.587922692
+horse face,label_1,0.620703638
+horse,label_1,0.674217701
+unicorn face,label_1,0.685634553
+zebra face,label_1,0.728562176
+deer,label_1,0.563000202
+cow face,label_1,0.53160274
+ox,label_1,0.511927068
+water buffalo,label_1,0.757316232
+cow,label_1,0.500125647
+raised hand with fingers splayed,label_1,0.873408377
+pig face,label_1,0.64207083
+pig,label_1,0.588856757
+boar,label_1,0.506517768
+pig nose,label_1,0.575184405
+ram,label_1,0.475593835
+sheep,label_1,0.607406855
+goat,label_0,0.561383545
+dromedary camel,label_1,0.703782737
+bactrian camel,label_1,0.75243926
+llama,label_1,0.516721129
+face throwing a kiss,label_1,0.770192564
+raised hand with fingers splayed,label_1,0.873408377
+giraffe face,label_1,0.720492423
+elephant,label_1,0.723016679
+rhinoceros,label_1,0.664677739
+hippopotamus,label_1,0.701335728
+mouse face,label_1,0.589133084
+mouse,label_1,0.601755619
+rat,label_1,0.521431386
+hamster face,label_1,0.583873391
+rabbit face,label_0,0.691785216
+rabbit,label_0,0.61664629
+raised hand with fingers splayed,label_1,0.873408377
+chipmunk,label_1,0.60288918
+hedgehog,label_1,0.651272297
+bat,label_1,0.519150674
+bear face,label_1,0.606776953
+koala,label_1,0.550610542
+panda face,label_1,0.648049772
+kangaroo,label_1,0.617796957
+badger,label_1,0.558991075
+paw prints,label_1,0.759179354
+turkey,label_1,0.595510542
+raised hand with fingers splayed,label_1,0.873408377
+chicken,label_0,0.566305757
+rooster,label_1,0.499540746
+hatching chick,label_1,0.739186347
+baby chick,label_1,0.565334141
+front facing baby chick,label_1,0.758800626
+bird,label_1,0.625948489
+penguin,label_1,0.707908094
+dove of peace,label_1,0.515654504
+eagle,label_1,0.605799675
+duck,label_0,0.477096051
+raised hand with fingers splayed,label_1,0.873408377
+swan,label_1,0.672010005
+owl,label_1,0.543806255
+peacock,label_1,0.57877624
+parrot,label_1,0.505255938
+frog face,label_1,0.568749547
+crocodile,label_1,0.546987474
+turtle,label_1,0.615416944
+lizard,label_1,0.57810545
+snake,label_1,0.648329973
+dragon face,label_1,0.668711424
+raised hand,label_1,0.664539993
+dragon,label_1,0.587610424
+sauropod,label_1,0.533618748
+t rex,label_1,0.648848593
+spouting whale,label_1,0.597279787
+whale,label_1,0.635700822
+dolphin,label_1,0.584661603
+fish,label_1,0.601844013
+tropical fish,label_1,0.752719283
+blowfish,label_1,0.626904964
+shark,label_1,0.602140069
+raised hand,label_1,0.664539993
+octopus,label_1,0.655740738
+spiral shell,label_1,0.636932671
+snail,label_1,0.554127693
+butterfly,label_1,0.73783052
+bug,label_1,0.480234534
+ant,label_1,0.504898429
+honeybee,label_1,0.641697049
+lady beetle,label_1,0.651591063
+cricket,label_1,0.570291698
+spider,label_1,0.574986041
+raised hand,label_1,0.664539993
+spider web,label_1,0.722598553
+scorpion,label_1,0.662836671
+mosquito,label_1,0.605817974
+microbe,label_1,0.628467202
+bouquet,label_1,0.580765486
+cherry blossom,label_1,0.654867589
+white flower,label_1,0.611942649
+rosette,label_1,0.606543183
+rose,label_1,0.551506042
+wilted flower,label_1,0.751753628
+raised hand,label_1,0.664539993
+hibiscus,label_1,0.644766986
+sunflower,label_1,0.641265213
+blossom,label_1,0.563452065
+tulip,label_1,0.520542562
+seedling,label_1,0.602531135
+evergreen tree,label_1,0.669087708
+deciduous tree,label_1,0.727478027
+palm tree,label_1,0.700637698
+cactus,label_1,0.580306709
+ear of rice,label_1,0.746454239
+raised hand,label_1,0.664539993
+herb,label_1,0.635065317
+shamrock,label_1,0.640001297
+four leaf clover,label_1,0.696905613
+maple leaf,label_1,0.728743374
+fallen leaf,label_1,0.786180735
+leaf fluttering in wind,label_1,0.792540908
+grapes,label_1,0.562893808
+melon,label_1,0.588038027
+watermelon,label_1,0.736368895
+tangerine,label_1,0.59648174
+raised hand,label_1,0.664539993
+lemon,label_1,0.588204563
+banana,label_1,0.580327392
+pineapple,label_1,0.673886299
+mango,label_1,0.554162145
+red apple,label_1,0.635926247
+green apple,label_1,0.630238414
+pear,label_1,0.562428653
+peach,label_1,0.57512027
+cherries,label_1,0.634948611
+strawberry,label_1,0.720734596
+kissing face,label_1,0.634452343
+raised hand with part between middle and ring fingers,label_1,0.902991235
+kiwifruit,label_1,0.642085671
+tomato,label_1,0.647517025
+coconut,label_1,0.619599223
+avocado,label_1,0.591522336
+aubergine,label_1,0.663002849
+potato,label_1,0.595611691
+carrot,label_1,0.550441027
+ear of maize,label_1,0.68272239
+hot pepper,label_1,0.733358383
+cucumber,label_0,0.46019721
+raised hand with part between middle and ring fingers,label_1,0.902991235
+leafy green,label_1,0.577511966
+broccoli,label_1,0.629524767
+mushroom,label_1,0.683163166
+peanuts,label_1,0.642196894
+chestnut,label_1,0.649269521
+bread,label_1,0.477074325
+croissant,label_1,0.63407433
+baguette bread,label_1,0.688306987
+pretzel,label_1,0.715171576
+bagel,label_1,0.586202741
+raised hand with part between middle and ring fingers,label_1,0.902991235
+pancakes,label_1,0.69857049
+cheese wedge,label_1,0.662278056
+meat on bone,label_1,0.678917944
+poultry leg,label_1,0.606812358
+cut of meat,label_1,0.539455652
+bacon,label_1,0.556622803
+hamburger,label_1,0.687840343
+french fries,label_1,0.712234318
+slice of pizza,label_1,0.736363947
+hot dog,label_1,0.655490875
+raised hand with part between middle and ring fingers,label_1,0.902991235
+sandwich,label_1,0.624208868
+taco,label_1,0.593880117
+burrito,label_1,0.740954816
+stuffed flatbread,label_1,0.685729802
+egg,label_1,0.570963979
+cooking,label_1,0.661880136
+shallow pan of food,label_1,0.770742238
+pot of food,label_1,0.659557164
+bowl with spoon,label_1,0.621601403
+green salad,label_1,0.71122396
+raised hand with part between middle and ring fingers,label_1,0.902991235
+popcorn,label_1,0.640135229
+salt shaker,label_1,0.759647131
+canned food,label_0,0.498282105
+bento box,label_1,0.617367268
+rice cracker,label_1,0.58609128
+rice ball,label_1,0.616604865
+cooked rice,label_1,0.671281397
+curry and rice,label_1,0.709844589
+steaming bowl,label_1,0.682985008
+spaghetti,label_1,0.594535649
+raised hand with part between middle and ring fingers,label_1,0.902991235
+roasted sweet potato,label_1,0.759307146
+oden,label_1,0.579940557
+sushi,label_1,0.588649571
+fried shrimp,label_1,0.694052815
+fish cake with swirl design,label_1,0.865854859
+moon cake,label_1,0.607222617
+dango,label_1,0.550735295
+dumpling,label_1,0.50688082
+fortune cookie,label_1,0.645756304
+takeout box,label_1,0.74488622
+ok hand sign,label_1,0.735442996
+crab,label_1,0.554490447
+lobster,label_1,0.475170016
+shrimp,label_1,0.645226836
+squid,label_1,0.502786338
+soft ice cream,label_1,0.590839922
+shaved ice,label_1,0.792715192
+ice cream,label_1,0.632256389
+doughnut,label_1,0.579777658
+cookie,label_1,0.474481225
+birthday cake,label_2,0.508101165
+ok hand sign,label_1,0.735442996
+shortcake,label_0,0.511733055
+cupcake,label_0,0.456987351
+pie,label_1,0.587409735
+chocolate bar,label_1,0.682594299
+candy,label_1,0.573808074
+lollipop,label_1,0.500360489
+custard,label_0,0.481452078
+honey pot,label_1,0.646695018
+baby bottle,label_1,0.634226263
+glass of milk,label_1,0.67670995
+ok hand sign,label_1,0.735442996
+hot beverage,label_1,0.682045341
+teacup without handle,label_1,0.667488337
+sake bottle and cup,label_1,0.753887117
+bottle with popping cork,label_1,0.72280854
+wine glass,label_1,0.67609483
+cocktail glass,label_1,0.672082126
+tropical drink,label_1,0.796237707
+beer mug,label_1,0.72839278
+clinking beer mugs,label_1,0.727989852
+clinking glasses,label_1,0.717596948
+ok hand sign,label_1,0.735442996
+tumbler glass,label_1,0.65996635
+cup with straw,label_1,0.748128414
+chopsticks,label_1,0.588989198
+fork and knife with plate,label_1,0.754756451
+fork and knife,label_1,0.629206896
+spoon,label_1,0.63777107
+hocho,label_1,0.526669443
+amphora,label_1,0.553198278
+earth globe europe africa,label_1,0.787701786
+earth globe americas,label_1,0.829924405
+white smiling face,label_2,0.707517385
+ok hand sign,label_1,0.735442996
+earth globe asia australia,label_1,0.870016098
+globe with meridians,label_1,0.82296747
+world map,label_1,0.709868968
+silhouette of japan,label_1,0.847060859
+compass,label_0,0.571405828
+snow capped mountain,label_1,0.765126824
+mountain,label_1,0.618822634
+volcano,label_1,0.638176501
+mount fuji,label_1,0.682310343
+camping,label_1,0.719576478
+ok hand sign,label_1,0.735442996
+beach with umbrella,label_1,0.824034274
+desert,label_0,0.459338963
+desert island,label_1,0.621061742
+national park,label_1,0.697919011
+stadium,label_1,0.691592872
+classical building,label_1,0.739046872
+building construction,label_1,0.700427115
+brick,label_1,0.637657642
+house buildings,label_1,0.658766985
+derelict house building,label_1,0.628402293
+victory hand,label_1,0.687476754
+house building,label_1,0.653490663
+house with garden,label_1,0.709154844
+office building,label_1,0.714431405
+japanese post office,label_1,0.766588092
+european post office,label_1,0.718289196
+hospital,label_1,0.552399278
+bank,label_1,0.593541443
+hotel,label_1,0.708342433
+love hotel,label_2,0.889723063
+convenience store,label_1,0.742714524
+victory hand,label_1,0.687476754
+school,label_1,0.583449543
+department store,label_1,0.599246621
+factory,label_1,0.55168432
+japanese castle,label_1,0.790706098
+european castle,label_1,0.750976205
+wedding,label_1,0.735097587
+tokyo tower,label_1,0.675841033
+statue of liberty,label_1,0.747094154
+church,label_1,0.678342104
+mosque,label_1,0.555413365
+victory hand,label_1,0.687476754
+synagogue,label_1,0.706979215
+shinto shrine,label_1,0.739820778
+kaaba,label_1,0.602764785
+fountain,label_1,0.530021906
+tent,label_1,0.578356981
+foggy,label_0,0.505111933
+night with stars,label_1,0.599223256
+cityscape,label_1,0.574166119
+sunrise over mountains,label_1,0.651093185
+sunrise,label_1,0.629270673
+victory hand,label_1,0.687476754
+cityscape at dusk,label_1,0.776732266
+sunset over buildings,label_1,0.8605932
+bridge at night,label_1,0.710754037
+hot springs,label_1,0.712352574
+carousel horse,label_1,0.717438877
+ferris wheel,label_1,0.597906828
+roller coaster,label_1,0.684103906
+barber pole,label_1,0.743364036
+circus tent,label_1,0.624400616
+steam locomotive,label_1,0.66930443
+victory hand,label_1,0.687476754
+railway car,label_1,0.690158963
+high speed train,label_1,0.784574449
+high speed train with bullet nose,label_1,0.682688117
+train,label_1,0.500688851
+metro,label_1,0.569467604
+light rail,label_1,0.717158973
+station,label_1,0.536840796
+tram,label_1,0.54903394
+monorail,label_1,0.575640678
+mountain railway,label_1,0.680808008
+victory hand,label_1,0.687476754
+tram car,label_1,0.640111327
+bus,label_1,0.536973238
+oncoming bus,label_1,0.813305438
+trolleybus,label_1,0.651925623
+minibus,label_1,0.58775264
+ambulance,label_1,0.65182513
+fire engine,label_1,0.695044875
+police car,label_1,0.621919274
+oncoming police car,label_1,0.658222973
+taxi,label_1,0.599908769
+hand with index and middle fingers crossed,label_1,0.830325723
+oncoming taxi,label_1,0.82659024
+automobile,label_1,0.652519822
+oncoming automobile,label_1,0.846342325
+recreational vehicle,label_1,0.806297123
+delivery truck,label_1,0.73075515
+articulated lorry,label_1,0.674863636
+tractor,label_1,0.613584816
+racing car,label_1,0.73079747
+racing motorcycle,label_1,0.800600529
+motor scooter,label_1,0.706632674
+hand with index and middle fingers crossed,label_1,0.830325723
+bicycle,label_1,0.675478876
+scooter,label_1,0.576363266
+skateboard,label_1,0.677421689
+bus stop,label_0,0.454942822
+motorway,label_1,0.635794103
+railway track,label_1,0.647849679
+oil drum,label_1,0.752626359
+fuel pump,label_1,0.709745824
+police cars revolving light,label_1,0.745592833
+horizontal traffic light,label_1,0.858100295
+kissing face with closed eyes,label_1,0.729017437
+hand with index and middle fingers crossed,label_1,0.830325723
+vertical traffic light,label_1,0.806504726
+octagonal sign,label_1,0.761869311
+construction sign,label_1,0.678370237
+anchor,label_1,0.612286747
+sailboat,label_1,0.628557444
+canoe,label_1,0.534163117
+speedboat,label_1,0.660290658
+passenger ship,label_1,0.748818815
+ferry,label_1,0.605536699
+motor boat,label_1,0.64235419
+hand with index and middle fingers crossed,label_1,0.830325723
+ship,label_1,0.594494939
+airplane,label_1,0.649724603
+small airplane,label_1,0.79459399
+airplane departure,label_1,0.740263939
+airplane arriving,label_1,0.787784696
+seat,label_1,0.512491822
+helicopter,label_1,0.697173595
+suspension railway,label_1,0.670408905
+mountain cableway,label_1,0.68498528
+aerial tramway,label_1,0.768760741
+hand with index and middle fingers crossed,label_1,0.830325723
+satellite,label_1,0.599402189
+rocket,label_1,0.475104898
+flying saucer,label_1,0.693014324
+bellhop bell,label_1,0.644387126
+luggage,label_1,0.536212504
+hourglass,label_1,0.666198611
+hourglass with flowing sand,label_1,0.853964865
+watch,label_1,0.611828089
+alarm clock,label_1,0.682063639
+stopwatch,label_1,0.675016224
+hand with index and middle fingers crossed,label_1,0.830325723
+timer clock,label_1,0.582616985
+mantelpiece clock,label_1,0.732795715
+clock face twelve oclock,label_1,0.79312706
+clock face twelve thirty,label_1,0.743140221
+clock face one oclock,label_1,0.727213204
+clock face one thirty,label_1,0.721120954
+clock face two oclock,label_1,0.74329716
+clock face two thirty,label_1,0.707612395
+clock face three oclock,label_1,0.74467802
+clock face three thirty,label_1,0.708078504
+i love you hand sign,label_2,0.972092688
+clock face four oclock,label_1,0.758941233
+clock face four thirty,label_1,0.706340253
+clock face five oclock,label_1,0.740841031
+clock face five thirty,label_1,0.697096407
+clock face six oclock,label_1,0.762623906
+clock face six thirty,label_1,0.722227275
+clock face seven oclock,label_1,0.771872342
+clock face seven thirty,label_1,0.700730324
+clock face eight oclock,label_1,0.786046803
+clock face eight thirty,label_1,0.722400606
+i love you hand sign,label_2,0.972092688
+clock face nine oclock,label_1,0.771459162
+clock face nine thirty,label_1,0.733879983
+clock face ten oclock,label_1,0.791481555
+clock face ten thirty,label_1,0.763656616
+clock face eleven oclock,label_1,0.816426694
+clock face eleven thirty,label_1,0.757780135
+new moon symbol,label_1,0.744791806
+waxing crescent moon symbol,label_1,0.880199075
+first quarter moon symbol,label_1,0.82057476
+waxing gibbous moon symbol,label_1,0.851719379
+i love you hand sign,label_2,0.972092688
+full moon symbol,label_1,0.703149855
+waning gibbous moon symbol,label_1,0.830218554
+last quarter moon symbol,label_1,0.831066668
+waning crescent moon symbol,label_1,0.855975807
+crescent moon,label_1,0.696548104
+new moon with face,label_1,0.797334731
+first quarter moon with face,label_1,0.876782775
+last quarter moon with face,label_1,0.877168894
+thermometer,label_1,0.669515967
+black sun with rays,label_1,0.767150462
+i love you hand sign,label_2,0.972092688
+full moon with face,label_1,0.688829362
+sun with face,label_1,0.793530464
+white medium star,label_1,0.774302065
+glowing star,label_2,0.598498464
+shooting star,label_1,0.755557001
+milky way,label_1,0.582406163
+cloud,label_1,0.588629663
+sun behind cloud,label_1,0.875363648
+thunder cloud and rain,label_1,0.864554346
+white sun with small cloud,label_1,0.822690725
+i love you hand sign,label_2,0.972092688
+white sun behind cloud,label_1,0.837370872
+white sun behind cloud with rain,label_1,0.887032688
+cloud with rain,label_1,0.845771492
+cloud with snow,label_1,0.784437537
+cloud with lightning,label_1,0.878538609
+cloud with tornado,label_1,0.872181535
+fog,label_0,0.438554853
+wind blowing face,label_1,0.693083346
+cyclone,label_1,0.621412039
+rainbow,label_1,0.778013408
+i love you hand sign,label_2,0.972092688
+closed umbrella,label_1,0.773600698
+umbrella,label_1,0.627824903
+umbrella with rain drops,label_1,0.870437503
+umbrella on ground,label_1,0.755980372
+high voltage sign,label_1,0.849848509
+snowflake,label_0,0.614058852
+snowman,label_1,0.674568892
+snowman without snow,label_1,0.765742123
+comet,label_1,0.522841036
+fire,label_1,0.604887247
+smiling face with open mouth and smiling eyes,label_2,0.867990494
+kissing face with smiling eyes,label_2,0.856242895
+sign of the horns,label_1,0.685877621
+droplet,label_1,0.636845648
+water wave,label_1,0.781248629
+jack o lantern,label_1,0.813535571
+christmas tree,label_1,0.654433608
+fireworks,label_1,0.736480832
+firework sparkler,label_1,0.769154549
+firecracker,label_1,0.715763986
+sparkles,label_1,0.654494047
+balloon,label_1,0.603883922
+party popper,label_1,0.737492979
+sign of the horns,label_1,0.685877621
+confetti ball,label_1,0.677671611
+tanabata tree,label_1,0.651061773
+pine decoration,label_1,0.637751162
+japanese dolls,label_1,0.788764834
+carp streamer,label_1,0.792168915
+wind chime,label_1,0.711043298
+moon viewing ceremony,label_1,0.867961347
+red gift envelope,label_1,0.776863456
+ribbon,label_1,0.573906004
+wrapped present,label_1,0.771787822
+sign of the horns,label_1,0.685877621
+reminder ribbon,label_1,0.810718775
+admission tickets,label_1,0.778653979
+ticket,label_1,0.532554805
+military medal,label_1,0.651348948
+trophy,label_1,0.638239503
+sports medal,label_1,0.768003583
+first place medal,label_1,0.844285011
+second place medal,label_1,0.808030844
+third place medal,label_1,0.883318603
+soccer ball,label_1,0.714574933
+sign of the horns,label_1,0.685877621
+baseball,label_1,0.711328804
+softball,label_1,0.713644922
+basketball and hoop,label_1,0.737974524
+volleyball,label_1,0.706371486
+american football,label_1,0.754116476
+rugby football,label_1,0.696087658
+tennis racquet and ball,label_1,0.884739518
+flying disc,label_1,0.746453285
+bowling,label_1,0.700923085
+cricket bat and ball,label_1,0.759634078
+sign of the horns,label_1,0.685877621
+field hockey stick and ball,label_1,0.834829569
+ice hockey stick and puck,label_1,0.807810962
+lacrosse stick and ball,label_1,0.783463895
+table tennis paddle and ball,label_1,0.847798109
+badminton racquet and shuttlecock,label_1,0.852306247
+boxing glove,label_1,0.701858521
+martial arts uniform,label_1,0.786547303
+goal net,label_1,0.73565191
+flag in hole,label_1,0.666671515
+ice skate,label_1,0.702086389
+sign of the horns,label_1,0.685877621
+fishing pole and fish,label_1,0.772070646
+running shirt with sash,label_1,0.779960215
+ski and ski boot,label_1,0.728078127
+sled,label_1,0.552543998
+curling stone,label_1,0.700541556
+direct hit,label_1,0.58935374
+billiards,label_0,0.461668104
+crystal ball,label_1,0.710947812
+nazar amulet,label_1,0.678235412
+video game,label_1,0.739168763
+call me hand,label_1,0.67593658
+joystick,label_1,0.659973621
+slot machine,label_1,0.582881391
+game die,label_0,0.563106418
+jigsaw puzzle piece,label_1,0.741586506
+teddy bear,label_1,0.694361389
+black spade suit,label_1,0.752237439
+black heart suit,label_1,0.751930356
+black diamond suit,label_1,0.754927874
+black club suit,label_1,0.732769847
+black chess pawn,label_1,0.709809065
+call me hand,label_1,0.67593658
+playing card black joker,label_1,0.784825563
+mahjong tile red dragon,label_1,0.861348093
+flower playing cards,label_1,0.732013583
+performing arts,label_1,0.732217252
+frame with picture,label_1,0.749145508
+artist palette,label_1,0.772481024
+spool of thread,label_1,0.749136448
+ball of yarn,label_1,0.589592338
+eyeglasses,label_1,0.713340342
+dark sunglasses,label_1,0.707501173
+call me hand,label_1,0.67593658
+goggles,label_1,0.516524613
+lab coat,label_1,0.633859336
+necktie,label_1,0.567180812
+t shirt,label_1,0.593605816
+jeans,label_1,0.619220197
+scarf,label_1,0.541400969
+gloves,label_1,0.588087738
+coat,label_1,0.589738071
+socks,label_0,0.46448651
+dress,label_1,0.518661022
+call me hand,label_1,0.67593658
+kimono,label_1,0.565722406
+bikini,label_1,0.557263494
+womans clothes,label_1,0.773029447
+purse,label_1,0.483221084
+handbag,label_1,0.645077407
+pouch,label_1,0.550177336
+shopping bags,label_1,0.711103857
+school satchel,label_1,0.759233415
+mans shoe,label_1,0.650770903
+athletic shoe,label_1,0.75855571
+face savouring delicious food,label_2,0.925187171
+call me hand,label_1,0.67593658
+hiking boot,label_1,0.824194491
+flat shoe,label_1,0.659386814
+high heeled shoe,label_1,0.796897531
+womans sandal,label_1,0.771517456
+womans boots,label_1,0.753751397
+crown,label_1,0.581616163
+womans hat,label_1,0.760947466
+top hat,label_1,0.719703496
+graduation cap,label_1,0.706748188
+billed cap,label_1,0.610234857
+call me hand,label_1,0.67593658
+helmet with white cross,label_1,0.812890887
+prayer beads,label_1,0.776633263
+lipstick,label_1,0.653794706
+ring,label_1,0.568050206
+gem stone,label_1,0.677289784
+speaker with cancellation stroke,label_1,0.846601248
+speaker,label_1,0.743855059
+speaker with one sound wave,label_1,0.821269035
+speaker with three sound waves,label_1,0.835185707
+public address loudspeaker,label_1,0.784492314
+white left pointing backhand index,label_1,0.868615925
+cheering megaphone,label_1,0.779880702
+postal horn,label_1,0.604603648
+bell,label_1,0.557180107
+bell with cancellation stroke,label_1,0.846376717
+musical score,label_1,0.772554398
+musical note,label_1,0.74148792
+multiple musical notes,label_1,0.814773738
+studio microphone,label_1,0.726641893
+level slider,label_1,0.729282796
+control knobs,label_1,0.665503085
+white left pointing backhand index,label_1,0.868615925
+microphone,label_1,0.598330259
+headphone,label_1,0.568704963
+radio,label_1,0.732602775
+saxophone,label_1,0.673874915
+guitar,label_1,0.634738147
+musical keyboard,label_1,0.762638628
+trumpet,label_1,0.589319587
+violin,label_1,0.603481233
+drum with drumsticks,label_1,0.85916853
+mobile phone,label_1,0.659682631
+white left pointing backhand index,label_1,0.868615925
+mobile phone with rightwards arrow at left,label_1,0.91213131
+black telephone,label_1,0.645236671
+telephone receiver,label_1,0.704411685
+pager,label_1,0.536995113
+fax machine,label_1,0.562134862
+battery,label_1,0.619434118
+electric plug,label_1,0.671884716
+personal computer,label_1,0.685953379
+desktop computer,label_1,0.650081098
+printer,label_1,0.580361485
+white left pointing backhand index,label_1,0.868615925
+keyboard,label_1,0.642424703
+three button mouse,label_1,0.747151732
+trackball,label_1,0.629440546
+minidisc,label_1,0.65304023
+floppy disk,label_1,0.605874598
+optical disc,label_1,0.671352506
+dvd,label_1,0.568965077
+abacus,label_1,0.625859439
+movie camera,label_1,0.736313105
+film frames,label_1,0.674550951
+white left pointing backhand index,label_1,0.868615925
+film projector,label_1,0.723756075
+clapper board,label_1,0.657494664
+television,label_1,0.629084587
+camera,label_1,0.583188653
+camera with flash,label_1,0.750083923
+video camera,label_1,0.678640544
+videocassette,label_1,0.610825062
+left pointing magnifying glass,label_1,0.770491898
+right pointing magnifying glass,label_1,0.76159817
+candle,label_1,0.599674821
+white left pointing backhand index,label_1,0.868615925
+electric light bulb,label_1,0.779215813
+electric torch,label_1,0.670021534
+izakaya lantern,label_1,0.645304084
+notebook with decorative cover,label_1,0.813606203
+closed book,label_1,0.706059217
+open book,label_1,0.731391668
+green book,label_1,0.638296425
+blue book,label_1,0.671313465
+orange book,label_1,0.656312168
+books,label_1,0.637811065
+white right pointing backhand index,label_1,0.875341177
+notebook,label_1,0.675357461
+ledger,label_1,0.640660226
+page with curl,label_1,0.848152399
+scroll,label_1,0.514987111
+page facing up,label_1,0.849233747
+newspaper,label_1,0.660415888
+rolled up newspaper,label_1,0.692997098
+bookmark tabs,label_1,0.742793143
+bookmark,label_1,0.613483131
+label,label_1,0.54512012
+white right pointing backhand index,label_1,0.875341177
+money bag,label_1,0.482324123
+banknote with yen sign,label_1,0.858804405
+banknote with dollar sign,label_1,0.84749043
+banknote with euro sign,label_1,0.845390439
+banknote with pound sign,label_1,0.848047078
+money with wings,label_1,0.774417996
+credit card,label_1,0.695837557
+receipt,label_1,0.644515753
+chart with upwards trend and yen sign,label_1,0.871151447
+currency exchange,label_1,0.681865692
+face with stuck out tongue,label_1,0.523110569
+white right pointing backhand index,label_1,0.875341177
+heavy dollar sign,label_1,0.808197796
+envelope,label_1,0.638444006
+e mail symbol,label_1,0.671460807
+incoming envelope,label_1,0.781126618
+envelope with downwards arrow above,label_1,0.879768372
+outbox tray,label_1,0.704837978
+inbox tray,label_1,0.660602629
+package,label_1,0.449656695
+closed mailbox with raised flag,label_1,0.849058151
+closed mailbox with lowered flag,label_1,0.812765956
+white right pointing backhand index,label_1,0.875341177
+open mailbox with raised flag,label_1,0.82772404
+open mailbox with lowered flag,label_1,0.816385627
+postbox,label_1,0.576506078
+ballot box with ballot,label_1,0.828077137
+pencil,label_1,0.647431016
+black nib,label_1,0.606176078
+lower left fountain pen,label_1,0.799167514
+lower left ballpoint pen,label_1,0.865951478
+lower left paintbrush,label_1,0.796802402
+lower left crayon,label_1,0.778704882
+white right pointing backhand index,label_1,0.875341177
+memo,label_1,0.550114512
+briefcase,label_1,0.626602709
+file folder,label_1,0.630231261
+card index dividers,label_1,0.736829758
+calendar,label_1,0.600913882
+tear off calendar,label_1,0.727719247
+spiral note pad,label_1,0.742756426
+spiral calendar pad,label_1,0.80668819
+card index,label_1,0.710748017
+chart with upwards trend,label_1,0.820130587
+white right pointing backhand index,label_1,0.875341177
+chart with downwards trend,label_1,0.725188553
+bar chart,label_1,0.716784954
+clipboard,label_1,0.594713151
+pushpin,label_1,0.617405593
+round pushpin,label_1,0.7492975
+paperclip,label_1,0.681934118
+linked paperclips,label_1,0.706600785
+straight ruler,label_1,0.654652953
+triangular ruler,label_1,0.771550655
+black scissors,label_1,0.688604891
+white up pointing backhand index,label_1,0.810550988
+card file box,label_1,0.694472194
+file cabinet,label_1,0.700465977
+wastebasket,label_0,0.516139328
+lock,label_1,0.472463846
+open lock,label_1,0.59141165
+lock with ink pen,label_1,0.780523658
+closed lock with key,label_1,0.750217259
+key,label_1,0.556523144
+old key,label_1,0.620512664
+hammer,label_1,0.509902835
+white up pointing backhand index,label_1,0.810550988
+pick,label_1,0.594158411
+hammer and pick,label_1,0.616229355
+hammer and wrench,label_1,0.643241227
+dagger knife,label_1,0.632071495
+crossed swords,label_1,0.762178481
+pistol,label_1,0.592320681
+bow and arrow,label_1,0.686663985
+shield,label_1,0.612554491
+wrench,label_1,0.509563029
+nut and bolt,label_1,0.744629502
+white up pointing backhand index,label_1,0.810550988
+gear,label_1,0.493983418
+compression,label_0,0.684396207
+scales,label_1,0.574271381
+link symbol,label_1,0.705962658
+chains,label_1,0.458770335
+toolbox,label_1,0.635274529
+magnet,label_1,0.65746069
+alembic,label_1,0.592006743
+test tube,label_1,0.559011996
+petri dish,label_1,0.626207948
+white up pointing backhand index,label_1,0.810550988
+dna double helix,label_1,0.681666493
+microscope,label_1,0.622648001
+telescope,label_1,0.680397034
+satellite antenna,label_1,0.672544956
+syringe,label_1,0.566045403
+pill,label_1,0.512962639
+door,label_1,0.519983649
+bed,label_1,0.484813243
+couch and lamp,label_1,0.718409598
+toilet,label_1,0.554261088
+white up pointing backhand index,label_1,0.810550988
+shower,label_1,0.696655869
+bathtub,label_1,0.597983539
+lotion bottle,label_1,0.623261154
+safety pin,label_1,0.662312508
+broom,label_1,0.563484371
+basket,label_1,0.558711708
+roll of paper,label_1,0.662030518
+bar of soap,label_1,0.722978771
+sponge,label_1,0.598901391
+fire extinguisher,label_1,0.581911683
+white up pointing backhand index,label_1,0.810550988
+shopping trolley,label_1,0.783705652
+smoking symbol,label_1,0.771569848
+coffin,label_1,0.596189141
+funeral urn,label_1,0.814496517
+moyai,label_1,0.523184478
+automated teller machine,label_1,0.692066789
+put litter in its place symbol,label_0,0.588346601
+potable water symbol,label_1,0.770274341
+wheelchair symbol,label_1,0.799658895
+mens symbol,label_1,0.710105956
+face with stuck out tongue and winking eye,label_1,0.574460387
+reversed hand with middle finger extended,label_1,0.86471498
+womens symbol,label_1,0.790553987
+restroom,label_1,0.671161473
+baby symbol,label_1,0.774843633
+water closet,label_1,0.643563211
+passport control,label_1,0.681930125
+customs,label_1,0.608483672
+baggage claim,label_1,0.702275455
+left luggage,label_1,0.704856038
+warning sign,label_1,0.614524484
+children crossing,label_1,0.680804372
+reversed hand with middle finger extended,label_1,0.86471498
+no entry,label_1,0.620549381
+no entry sign,label_1,0.678711474
+no bicycles,label_1,0.63641572
+no smoking symbol,label_1,0.651777267
+do not litter symbol,label_0,0.707066596
+non potable water symbol,label_1,0.767028511
+no pedestrians,label_1,0.641792536
+no mobile phones,label_1,0.644820035
+no one under eighteen symbol,label_1,0.743316829
+radioactive sign,label_1,0.803209543
+reversed hand with middle finger extended,label_1,0.86471498
+biohazard sign,label_1,0.727060795
+upwards black arrow,label_1,0.824763834
+north east arrow,label_1,0.696656525
+black rightwards arrow,label_1,0.836521566
+south east arrow,label_1,0.704544365
+downwards black arrow,label_1,0.842082858
+south west arrow,label_1,0.715680003
+leftwards black arrow,label_1,0.841791272
+north west arrow,label_1,0.723940015
+up down arrow,label_1,0.745869458
+reversed hand with middle finger extended,label_1,0.86471498
+left right arrow,label_1,0.794957519
+leftwards arrow with hook,label_1,0.778723896
+rightwards arrow with hook,label_1,0.773859382
+arrow pointing rightwards then curving upwards,label_1,0.855580568
+arrow pointing rightwards then curving downwards,label_1,0.87823081
+clockwise downwards and upwards open circle arrows,label_1,0.894600391
+anticlockwise downwards and upwards open circle arrows,label_1,0.886604071
+back with leftwards arrow above,label_1,0.912419319
+end with leftwards arrow above,label_1,0.909852684
+on with exclamation mark with left right arrow above,label_1,0.88615042
+reversed hand with middle finger extended,label_1,0.86471498
+soon with rightwards arrow above,label_1,0.919564724
+top with upwards arrow above,label_1,0.874731898
+place of worship,label_1,0.749588132
+atom symbol,label_1,0.649612486
+om symbol,label_1,0.697302341
+star of david,label_1,0.775284529
+wheel of dharma,label_1,0.790866494
+yin yang,label_1,0.657318056
+latin cross,label_1,0.609671235
+orthodox cross,label_1,0.601698458
+reversed hand with middle finger extended,label_1,0.86471498
+star and crescent,label_1,0.710100293
+peace symbol,label_2,0.52409935
+menorah with nine branches,label_1,0.831304312
+six pointed star with middle dot,label_1,0.841866791
+aries,label_1,0.483351946
+taurus,label_1,0.592733026
+gemini,label_1,0.603199959
+cancer,label_0,0.579803228
+leo,label_1,0.511824071
+virgo,label_1,0.651382208
+white down pointing backhand index,label_1,0.856966019
+libra,label_1,0.577057362
+scorpius,label_1,0.638428748
+sagittarius,label_1,0.732442021
+capricorn,label_1,0.67822057
+aquarius,label_1,0.673629701
+pisces,label_1,0.691469431
+ophiuchus,label_1,0.57828927
+twisted rightwards arrows,label_1,0.812295496
+clockwise rightwards and leftwards open circle arrows,label_1,0.906866252
+clockwise rightwards and leftwards open circle arrows with circled one overlay,label_1,0.919449031
+white down pointing backhand index,label_1,0.856966019
+black right pointing triangle,label_1,0.732458472
+black right pointing double triangle,label_1,0.761715293
+black right pointing double triangle with vertical bar,label_1,0.837062955
+black right pointing triangle with double vertical bar,label_1,0.847506404
+black left pointing triangle,label_1,0.735233963
+black left pointing double triangle,label_1,0.760694087
+black left pointing double triangle with vertical bar,label_1,0.831734419
+up pointing small red triangle,label_1,0.8048262
+black up pointing double triangle,label_1,0.699182868
+down pointing small red triangle,label_1,0.826292872
+white down pointing backhand index,label_1,0.856966019
+black down pointing double triangle,label_1,0.719907582
+double vertical bar,label_1,0.706358194
+black square for stop,label_1,0.720996499
+black circle for record,label_1,0.866530657
+eject symbol,label_1,0.675294638
+cinema,label_1,0.707045257
+low brightness symbol,label_1,0.809405744
+high brightness symbol,label_1,0.673514605
+antenna with bars,label_1,0.797933638
+vibration mode,label_1,0.714104831
+white down pointing backhand index,label_1,0.856966019
+mobile phone off,label_1,0.601839185
+permanent paper sign,label_1,0.788568377
+black universal recycling symbol,label_1,0.820491493
+fleur de lis,label_1,0.614664257
+trident emblem,label_1,0.757971287
+name badge,label_1,0.643800318
+japanese symbol for beginner,label_1,0.826766789
+heavy large circle,label_1,0.838761985
+white heavy check mark,label_1,0.804555357
+ballot box with check,label_1,0.731219888
+grinning face with one large and one small eye,label_1,0.544713855
+white down pointing backhand index,label_1,0.856966019
+heavy check mark,label_1,0.756422281
+heavy multiplication x,label_1,0.810430229
+cross mark,label_1,0.670408189
+negative squared cross mark,label_1,0.667482078
+heavy plus sign,label_1,0.622427106
+heavy minus sign,label_1,0.732129216
+heavy division sign,label_1,0.771911085
+curly loop,label_1,0.679415107
+double curly loop,label_1,0.696311712
+part alternation mark,label_1,0.766735673
+white down pointing backhand index,label_1,0.856966019
+eight spoked asterisk,label_1,0.777625144
+eight pointed black star,label_1,0.710742116
+sparkle,label_1,0.655292809
+double exclamation mark,label_1,0.741634011
+exclamation question mark,label_1,0.766832888
+black question mark ornament,label_1,0.818073094
+white question mark ornament,label_1,0.835011423
+white exclamation mark ornament,label_1,0.820257068
+heavy exclamation mark symbol,label_1,0.757652044
+wavy dash,label_1,0.705172896
+white up pointing index,label_1,0.774513602
+trade mark sign,label_1,0.82997632
+keycap ten,label_1,0.750748217
+input symbol for latin capital letters,label_1,0.866455317
+input symbol for latin small letters,label_1,0.863511384
+input symbol for numbers,label_1,0.822731793
+input symbol for symbols,label_1,0.846325755
+input symbol for latin letters,label_1,0.842320979
+negative squared latin capital letter a,label_1,0.676224113
+negative squared ab,label_1,0.665411413
+negative squared latin capital letter b,label_1,0.675530314
+white up pointing index,label_1,0.774513602
+squared cl,label_1,0.678913593
+squared cool,label_2,0.862764835
+squared free,label_1,0.635328829
+information source,label_1,0.749678373
+squared id,label_1,0.684218407
+circled latin capital letter m,label_1,0.876909554
+squared new,label_1,0.766961515
+squared ng,label_1,0.69186914
+negative squared latin capital letter o,label_1,0.694063187
+squared ok,label_1,0.572067261
+white up pointing index,label_1,0.774513602
+negative squared latin capital letter p,label_1,0.678631783
+squared sos,label_1,0.543049037
+squared up with exclamation mark,label_1,0.598711312
+squared vs,label_1,0.720218003
+squared katakana koko,label_1,0.702058494
+squared katakana sa,label_1,0.726309121
+squared cjk unified ideograph 6708,label_1,0.865856647
+squared cjk unified ideograph 6709,label_1,0.852258563
+squared cjk unified ideograph 6307,label_1,0.84966737
+circled ideograph advantage,label_1,0.779142261
+white up pointing index,label_1,0.774513602
+squared cjk unified ideograph 5272,label_1,0.858864963
+squared cjk unified ideograph 7121,label_1,0.854088485
+squared cjk unified ideograph 7981,label_1,0.85940057
+circled ideograph accept,label_1,0.845438063
+squared cjk unified ideograph 7533,label_1,0.866729081
+squared cjk unified ideograph 5408,label_1,0.847299159
+squared cjk unified ideograph 7a7a,label_1,0.844198167
+circled ideograph congratulation,label_2,0.886849463
+circled ideograph secret,label_1,0.79868561
+squared cjk unified ideograph 55b6,label_1,0.838043511
+white up pointing index,label_1,0.774513602
+squared cjk unified ideograph 6e80,label_1,0.857975304
+large red circle,label_1,0.786969602
+large blue circle,label_1,0.780640841
+medium black circle,label_1,0.782990932
+medium white circle,label_1,0.786464334
+black large square,label_1,0.705803394
+white large square,label_1,0.736659348
+black medium square,label_1,0.673397183
+white medium square,label_1,0.731232166
+black small square,label_1,0.696443617
+white up pointing index,label_1,0.774513602
+white small square,label_1,0.733768582
+large orange diamond,label_1,0.73087436
+large blue diamond,label_1,0.688426435
+small orange diamond,label_1,0.754246414
+small blue diamond,label_1,0.750709414
+up pointing red triangle,label_1,0.741818726
+down pointing red triangle,label_1,0.74882108
+diamond shape with a dot inside,label_1,0.823971152
+radio button,label_1,0.647580743
+white square button,label_1,0.78498894
+thumbs up sign,label_2,0.885221243
+black square button,label_1,0.747397065
+chequered flag,label_1,0.718119502
+triangular flag on post,label_1,0.856649995
+crossed flags,label_1,0.687869549
+waving black flag,label_1,0.787826657
+waving white flag,label_1,0.714674056
+rainbow flag,label_1,0.791179121
+pirate flag,label_1,0.730092347
+flag for ascension island,label_1,0.835763454
+flag for andorra,label_1,0.829978883
+thumbs up sign,label_2,0.885221243
+flag for united arab emirates,label_1,0.846398115
+flag for afghanistan,label_1,0.799529374
+flag for antigua barbuda,label_1,0.839877665
+flag for anguilla,label_1,0.807463527
+flag for albania,label_1,0.850517154
+flag for armenia,label_1,0.815739214
+flag for angola,label_1,0.779955566
+flag for antarctica,label_1,0.824706554
+flag for argentina,label_1,0.844397604
+flag for american samoa,label_1,0.862262428
+face with stuck out tongue and tightly closed eyes,label_1,0.534758151
+thumbs up sign,label_2,0.885221243
+flag for austria,label_1,0.840527713
+flag for australia,label_1,0.852726221
+flag for aruba,label_1,0.823149264
+flag for aland islands,label_1,0.864067197
+flag for azerbaijan,label_1,0.78999263
+flag for bosnia herzegovina,label_1,0.856122613
+flag for barbados,label_1,0.801022291
+flag for bangladesh,label_1,0.861350298
+flag for belgium,label_1,0.835533619
+flag for burkina faso,label_1,0.817039549
+thumbs up sign,label_2,0.885221243
+flag for bulgaria,label_1,0.836505771
+flag for bahrain,label_1,0.81827122
+flag for burundi,label_1,0.792754292
+flag for benin,label_1,0.784799576
+flag for st barthelemy,label_1,0.846771359
+flag for bermuda,label_1,0.813291311
+flag for brunei,label_1,0.809997022
+flag for bolivia,label_1,0.800664902
+flag for caribbean netherlands,label_1,0.868692756
+flag for brazil,label_1,0.813236356
+thumbs up sign,label_2,0.885221243
+flag for bahamas,label_1,0.789398015
+flag for bhutan,label_1,0.853968859
+flag for bouvet island,label_1,0.820718169
+flag for botswana,label_1,0.716518044
+flag for belarus,label_1,0.828573883
+flag for belize,label_1,0.774173379
+flag for canada,label_1,0.80434674
+flag for cocos islands,label_1,0.853966296
+flag for congo kinshasa,label_1,0.87796241
+flag for central african republic,label_1,0.854921937
+thumbs up sign,label_2,0.885221243
+flag for congo brazzaville,label_1,0.854802191
+flag for switzerland,label_1,0.838792443
+flag for cote divoire,label_1,0.793687046
+flag for cook islands,label_1,0.78068924
+flag for chile,label_1,0.76900357
+flag for cameroon,label_1,0.821320176
+flag for china,label_1,0.849474669
+flag for colombia,label_1,0.8036412
+flag for clipperton island,label_1,0.843837917
+flag for costa rica,label_1,0.839734197
+thumbs down sign,label_1,0.649273813
+flag for cuba,label_1,0.771166444
+flag for cape verde,label_1,0.785315275
+flag for curacao,label_1,0.797037005
+flag for christmas island,label_1,0.767462254
+flag for cyprus,label_1,0.849944413
+flag for czech republic,label_1,0.832247317
+flag for germany,label_1,0.820521355
+flag for diego garcia,label_1,0.819081604
+flag for djibouti,label_1,0.853431702
+flag for denmark,label_1,0.812796533
+thumbs down sign,label_1,0.649273813
+flag for dominica,label_1,0.848379195
+flag for dominican republic,label_1,0.802183807
+flag for algeria,label_1,0.842956662
+flag for ceuta melilla,label_1,0.83171469
+flag for ecuador,label_1,0.833671212
+flag for estonia,label_1,0.803594053
+flag for egypt,label_1,0.744560063
+flag for western sahara,label_1,0.84979552
+flag for eritrea,label_1,0.805380464
+flag for spain,label_1,0.823890626
+thumbs down sign,label_1,0.649273813
+flag for ethiopia,label_1,0.766797066
+flag for european union,label_1,0.800175965
+flag for finland,label_1,0.816662312
+flag for fiji,label_1,0.784941316
+flag for falkland islands,label_1,0.858878136
+flag for micronesia,label_1,0.84420377
+flag for faroe islands,label_1,0.84766376
+flag for france,label_1,0.782116234
+flag for gabon,label_1,0.816380918
+flag for united kingdom,label_1,0.737431347
+thumbs down sign,label_1,0.649273813
+flag for grenada,label_1,0.8175174
+flag for georgia,label_1,0.813796341
+flag for french guiana,label_1,0.845770001
+flag for guernsey,label_1,0.825397789
+flag for ghana,label_1,0.775518954
+flag for gibraltar,label_1,0.836322367
+flag for greenland,label_1,0.789312959
+flag for gambia,label_1,0.771224797
+flag for guinea,label_1,0.797832489
+flag for guadeloupe,label_1,0.859888434
+thumbs down sign,label_1,0.649273813
+flag for equatorial guinea,label_1,0.861477792
+flag for greece,label_1,0.854888797
+flag for south georgia south sandwich islands,label_1,0.89285332
+flag for guatemala,label_1,0.859060943
+flag for guam,label_1,0.760329187
+flag for guinea bissau,label_1,0.805559635
+flag for guyana,label_1,0.768335879
+flag for hong kong,label_1,0.849273145
+flag for heard mcdonald islands,label_1,0.816286087
+flag for honduras,label_1,0.84030354
+thumbs down sign,label_1,0.649273813
+flag for croatia,label_1,0.826727688
+flag for haiti,label_1,0.829238057
+flag for hungary,label_1,0.61520493
+flag for canary islands,label_1,0.8326509
+flag for indonesia,label_1,0.817850888
+flag for ireland,label_1,0.824161172
+flag for israel,label_1,0.552414358
+flag for isle of man,label_1,0.845410883
+flag for india,label_1,0.78186959
+flag for british indian ocean territory,label_1,0.851799786
+money mouth face,label_0,0.519415617
+raised fist,label_1,0.755340934
+flag for iraq,label_1,0.756693363
+flag for iran,label_1,0.812927783
+flag for iceland,label_1,0.815710306
+flag for italy,label_1,0.856033504
+flag for jersey,label_1,0.76916045
+flag for jamaica,label_1,0.851844788
+flag for jordan,label_1,0.812192619
+flag for japan,label_1,0.847068727
+flag for kenya,label_1,0.778750956
+flag for kyrgyzstan,label_1,0.874431968
+raised fist,label_1,0.755340934
+flag for cambodia,label_1,0.807630301
+flag for kiribati,label_1,0.823884726
+flag for comoros,label_1,0.765746415
+flag for st kitts nevis,label_1,0.873351753
+flag for north korea,label_1,0.872056663
+flag for south korea,label_1,0.862523258
+flag for kuwait,label_1,0.851209641
+flag for cayman islands,label_1,0.862704396
+flag for kazakhstan,label_1,0.842132568
+flag for laos,label_1,0.679802239
+raised fist,label_1,0.755340934
+flag for lebanon,label_1,0.824247539
+flag for st lucia,label_1,0.83639425
+flag for liechtenstein,label_1,0.829779267
+flag for sri lanka,label_1,0.867692649
+flag for liberia,label_1,0.75279361
+flag for lesotho,label_1,0.791439056
+flag for lithuania,label_1,0.847796321
+flag for luxembourg,label_1,0.827687621
+flag for latvia,label_1,0.812609911
+flag for libya,label_1,0.774306476
+raised fist,label_1,0.755340934
+flag for morocco,label_1,0.787646294
+flag for monaco,label_1,0.780050874
+flag for moldova,label_1,0.787702203
+flag for montenegro,label_1,0.866007924
+flag for st martin,label_1,0.853670716
+flag for madagascar,label_1,0.827250361
+flag for marshall islands,label_1,0.863817275
+flag for macedonia,label_1,0.840390623
+flag for mali,label_1,0.780491769
+flag for myanmar,label_1,0.67664659
+raised fist,label_1,0.755340934
+flag for mongolia,label_0,0.643268287
+flag for macau,label_1,0.756002605
+flag for northern mariana islands,label_1,0.883985698
+flag for martinique,label_1,0.828848481
+flag for mauritania,label_1,0.813497365
+flag for montserrat,label_1,0.789993227
+flag for malta,label_1,0.749620557
+flag for mauritius,label_1,0.827053547
+flag for maldives,label_1,0.776784182
+flag for malawi,label_1,0.818881094
+raised fist,label_1,0.755340934
+flag for mexico,label_1,0.812659919
+flag for malaysia,label_1,0.81654799
+flag for mozambique,label_1,0.858001888
+flag for namibia,label_1,0.854955614
+flag for new caledonia,label_1,0.859769106
+flag for niger,label_1,0.803982437
+flag for norfolk island,label_1,0.858445704
+flag for nigeria,label_1,0.769970298
+flag for nicaragua,label_1,0.844029486
+flag for netherlands,label_1,0.863297582
+fisted hand sign,label_1,0.767972469
+flag for norway,label_1,0.832089007
+flag for nepal,label_1,0.784677982
+flag for nauru,label_1,0.8274948
+flag for niue,label_1,0.778597593
+flag for new zealand,label_1,0.85610646
+flag for oman,label_1,0.79273361
+flag for panama,label_1,0.819915652
+flag for peru,label_1,0.772168398
+flag for french polynesia,label_1,0.828991055
+flag for papua new guinea,label_1,0.867332458
+fisted hand sign,label_1,0.767972469
+flag for philippines,label_1,0.842006564
+flag for pakistan,label_1,0.830573499
+flag for poland,label_1,0.810287058
+flag for st pierre miquelon,label_1,0.858239591
+flag for pitcairn islands,label_1,0.843753815
+flag for puerto rico,label_1,0.864184439
+flag for palestinian territories,label_1,0.826915443
+flag for portugal,label_1,0.84485954
+flag for palau,label_1,0.778164804
+flag for paraguay,label_1,0.808090985
+fisted hand sign,label_1,0.767972469
+flag for qatar,label_1,0.811256349
+flag for reunion,label_1,0.506065428
+flag for romania,label_1,0.815026879
+flag for serbia,label_1,0.79843837
+flag for russia,label_1,0.615234196
+flag for rwanda,label_1,0.841594636
+flag for saudi arabia,label_1,0.874286056
+flag for solomon islands,label_1,0.858363092
+flag for seychelles,label_1,0.87222141
+flag for sudan,label_1,0.77605468
+fisted hand sign,label_1,0.767972469
+flag for sweden,label_1,0.851478934
+flag for singapore,label_1,0.805235744
+flag for st helena,label_1,0.855943024
+flag for slovenia,label_0,0.713904023
+flag for svalbard jan mayen,label_1,0.908441126
+flag for slovakia,label_1,0.813633978
+flag for sierra leone,label_1,0.857885778
+flag for san marino,label_1,0.809311152
+flag for senegal,label_1,0.81809479
+flag for somalia,label_1,0.814503849
+hugging face,label_1,0.540962398
+fisted hand sign,label_1,0.767972469
+flag for suriname,label_1,0.809900045
+flag for south sudan,label_1,0.854896247
+flag for sao tome principe,label_1,0.81007427
+flag for el salvador,label_1,0.804766774
+flag for sint maarten,label_1,0.817558169
+flag for syria,label_1,0.791982353
+flag for swaziland,label_1,0.800571859
+flag for tristan da cunha,label_1,0.843378782
+flag for turks caicos islands,label_1,0.864342928
+flag for chad,label_1,0.782080352
+fisted hand sign,label_1,0.767972469
+flag for french southern territories,label_1,0.811018944
+flag for togo,label_1,0.79322654
+flag for thailand,label_1,0.869672596
+flag for tajikistan,label_1,0.793600023
+flag for tokelau,label_1,0.808743894
+flag for timor leste,label_1,0.810915053
+flag for turkmenistan,label_1,0.817438602
+flag for tunisia,label_1,0.806573451
+flag for tonga,label_1,0.769624531
+flag for turkey,label_1,0.78865248
+left facing fist,label_1,0.773106754
+flag for trinidad tobago,label_1,0.8776142
+flag for tuvalu,label_1,0.799201071
+flag for taiwan,label_1,0.833519042
+flag for tanzania,label_1,0.805892289
+flag for ukraine,label_1,0.772638381
+flag for uganda,label_1,0.844576657
+flag for us outlying islands,label_1,0.861596704
+flag for united nations,label_2,0.494408906
+flag for united states,label_1,0.824693084
+flag for uruguay,label_1,0.812717795
+left facing fist,label_1,0.773106754
+flag for uzbekistan,label_1,0.83422792
+flag for vatican city,label_1,0.852214217
+flag for st vincent grenadines,label_1,0.859714568
+flag for venezuela,label_1,0.753121197
+flag for british virgin islands,label_1,0.856846869
+flag for us virgin islands,label_1,0.804779828
+flag for vietnam,label_1,0.774600744
+flag for vanuatu,label_1,0.886407614
+flag for wallis futuna,label_1,0.820611298
+flag for samoa,label_1,0.783701301
+left facing fist,label_1,0.773106754
+flag for kosovo,label_1,0.787988305
+flag for yemen,label_1,0.816401422
+flag for mayotte,label_1,0.827742338
+flag for south africa,label_1,0.813317835
+flag for zambia,label_1,0.83561337
+flag for zimbabwe,label_1,0.808111846
+flag for england,label_1,0.811688185
+flag for scotland,label_1,0.790868998
+flag for wales,label_1,0.865272999
+left facing fist,label_1,0.773106754
+left facing fist,label_1,0.773106754
+left facing fist,label_1,0.773106754
+right facing fist,label_1,0.772931933
+right facing fist,label_1,0.772931933
+smiling face with smiling eyes and hand covering mouth,label_2,0.869584501
+right facing fist,label_1,0.772931933
+right facing fist,label_1,0.772931933
+right facing fist,label_1,0.772931933
+right facing fist,label_1,0.772931933
+clapping hands sign,label_1,0.794483185
+clapping hands sign,label_1,0.794483185
+clapping hands sign,label_1,0.794483185
+clapping hands sign,label_1,0.794483185
+clapping hands sign,label_1,0.794483185
+clapping hands sign,label_1,0.794483185
+face with finger covering closed lips,label_1,0.820942581
+person raising both hands in celebration,label_2,0.871439278
+person raising both hands in celebration,label_2,0.871439278
+person raising both hands in celebration,label_2,0.871439278
+person raising both hands in celebration,label_2,0.871439278
+person raising both hands in celebration,label_2,0.871439278
+person raising both hands in celebration,label_2,0.871439278
+open hands sign,label_1,0.791537941
+open hands sign,label_1,0.791537941
+open hands sign,label_1,0.791537941
+open hands sign,label_1,0.791537941
+grinning face with smiling eyes,label_2,0.889411569
+thinking face,label_1,0.684993982
+open hands sign,label_1,0.791537941
+open hands sign,label_1,0.791537941
+palms up together,label_1,0.530804574
+palms up together,label_1,0.530804574
+palms up together,label_1,0.530804574
+palms up together,label_1,0.530804574
+palms up together,label_1,0.530804574
+palms up together,label_1,0.530804574
+handshake,label_1,0.784416437
+person with folded hands,label_1,0.796567321
+zipper mouth face,label_1,0.664158523
+person with folded hands,label_1,0.796567321
+person with folded hands,label_1,0.796567321
+person with folded hands,label_1,0.796567321
+person with folded hands,label_1,0.796567321
+person with folded hands,label_1,0.796567321
+writing hand,label_1,0.692474782
+writing hand,label_1,0.692474782
+writing hand,label_1,0.692474782
+writing hand,label_1,0.692474782
+writing hand,label_1,0.692474782
+face with one eyebrow raised,label_1,0.795104444
+writing hand,label_1,0.692474782
+nail polish,label_1,0.70804143
+nail polish,label_1,0.70804143
+nail polish,label_1,0.70804143
+nail polish,label_1,0.70804143
+nail polish,label_1,0.70804143
+nail polish,label_1,0.70804143
+selfie,label_1,0.622075379
+selfie,label_1,0.622075379
+selfie,label_1,0.622075379
+neutral face,label_1,0.612406552
+selfie,label_1,0.622075379
+selfie,label_1,0.622075379
+selfie,label_1,0.622075379
+flexed biceps,label_1,0.802506745
+flexed biceps,label_1,0.802506745
+flexed biceps,label_1,0.802506745
+flexed biceps,label_1,0.802506745
+flexed biceps,label_1,0.802506745
+flexed biceps,label_1,0.802506745
+leg,label_1,0.527459204
+expressionless face,label_1,0.480991274
+leg,label_1,0.527459204
+leg,label_1,0.527459204
+leg,label_1,0.527459204
+leg,label_1,0.527459204
+leg,label_1,0.527459204
+foot,label_1,0.644040883
+foot,label_1,0.644040883
+foot,label_1,0.644040883
+foot,label_1,0.644040883
+foot,label_1,0.644040883
+face without mouth,label_1,0.704576433
+foot,label_1,0.644040883
+ear,label_1,0.518661261
+ear,label_1,0.518661261
+ear,label_1,0.518661261
+ear,label_1,0.518661261
+ear,label_1,0.518661261
+ear,label_1,0.518661261
+nose,label_1,0.591127098
+nose,label_1,0.591127098
+nose,label_1,0.591127098
+smirking face,label_1,0.625754833
+nose,label_1,0.591127098
+nose,label_1,0.591127098
+nose,label_1,0.591127098
+brain,label_1,0.577879965
+tooth,label_1,0.572628081
+bone,label_1,0.505617917
+eyes,label_1,0.546256125
+eye,label_1,0.504945695
+tongue,label_1,0.579372227
+mouth,label_1,0.567917585
+unamused face,label_0,0.623973012
+baby,label_1,0.611704111
+baby,label_1,0.611704111
+baby,label_1,0.611704111
+baby,label_1,0.611704111
+baby,label_1,0.611704111
+baby,label_1,0.611704111
+child,label_1,0.61132735
+child,label_1,0.61132735
+child,label_1,0.61132735
+child,label_1,0.61132735
+face with rolling eyes,label_1,0.737899601
+child,label_1,0.61132735
+child,label_1,0.61132735
+boy,label_1,0.491151094
+boy,label_1,0.491151094
+boy,label_1,0.491151094
+boy,label_1,0.491151094
+boy,label_1,0.491151094
+boy,label_1,0.491151094
+girl,label_1,0.54749018
+girl,label_1,0.54749018
+grimacing face,label_1,0.670045316
+girl,label_1,0.54749018
+girl,label_1,0.54749018
+girl,label_1,0.54749018
+girl,label_1,0.54749018
+adult,label_1,0.619776905
+adult,label_1,0.619776905
+adult,label_1,0.619776905
+adult,label_1,0.619776905
+adult,label_1,0.619776905
+adult,label_1,0.619776905
+smiling face with open mouth and tightly closed eyes,label_1,0.570319414
+lying face,label_1,0.573909402
+person with blond hair,label_1,0.89128077
+person with blond hair,label_1,0.89128077
+person with blond hair,label_1,0.89128077
+person with blond hair,label_1,0.89128077
+person with blond hair,label_1,0.89128077
+person with blond hair,label_1,0.89128077
+man,label_1,0.544916511
+man,label_1,0.544916511
+man,label_1,0.544916511
+man,label_1,0.544916511
+relieved face,label_2,0.609416306
+man,label_1,0.544916511
+man,label_1,0.544916511
+bearded person,label_0,0.583706141
+bearded person,label_0,0.583706141
+bearded person,label_0,0.583706141
+bearded person,label_0,0.583706141
+bearded person,label_0,0.583706141
+bearded person,label_0,0.583706141
+blond man,label_1,0.651791453
+blond man type 1 2,label_1,0.769523442
+pensive face,label_1,0.68748045
+blond man type 3,label_1,0.77333045
+blond man type 4,label_1,0.766739607
+blond man type 5,label_1,0.754558384
+blond man type 6,label_1,0.776979804
+man red haired,label_1,0.809348345
+man red haired light skin tone,label_1,0.761938095
+man red haired medium light skin tone,label_1,0.792216539
+man red haired medium skin tone,label_1,0.795881927
+man red haired dark skin tone,label_1,0.805606723
+man red haired medium dark skin tone,label_1,0.81725812
+sleepy face,label_1,0.527753174
+man curly haired,label_1,0.836081564
+man curly haired light skin tone,label_1,0.777375281
+man curly haired medium light skin tone,label_1,0.813229799
+man curly haired medium skin tone,label_1,0.819221854
+man curly haired medium dark skin tone,label_1,0.833494842
+man curly haired dark skin tone,label_1,0.816036582
+man white haired,label_1,0.788750708
+man white haired light skin tone,label_1,0.737680316
+man white haired medium light skin tone,label_1,0.770059645
+man white haired medium skin tone,label_1,0.768381417
+drooling face,label_1,0.513430476
+man white haired medium dark skin tone,label_1,0.795497
+man white haired dark skin tone,label_1,0.77461952
+man bald,label_1,0.602240562
+man bald light skin tone,label_1,0.765564442
+man bald medium light skin tone,label_1,0.784544349
+man bald medium skin tone,label_1,0.777089298
+man bald medium dark skin tone,label_1,0.802681983
+man bald dark skin tone,label_1,0.793546498
+woman,label_1,0.635684669
+woman,label_1,0.635684669
+sleeping face,label_1,0.696847081
+woman,label_1,0.635684669
+woman,label_1,0.635684669
+woman,label_1,0.635684669
+woman,label_1,0.635684669
+blonde woman,label_1,0.790091634
+blonde woman type 1 2,label_1,0.830753386
+blonde woman type 3,label_1,0.812632978
+blonde woman type 4,label_1,0.823944867
+blonde woman type 5,label_1,0.802938163
+blonde woman type 6,label_1,0.823359191
+face with medical mask,label_1,0.746658087
+woman red haired,label_1,0.840388894
+woman red haired light skin tone,label_1,0.748780191
+woman red haired medium light skin tone,label_1,0.781610191
+woman red haired medium skin tone,label_1,0.786503553
+woman red haired medium dark skin tone,label_1,0.805611908
+woman red haired dark skin tone,label_1,0.795990288
+woman curly haired,label_1,0.853966117
+woman curly haired light skin tone,label_1,0.764363587
+woman curly haired medium light skin tone,label_1,0.791638911
+woman curly haired medium skin tone,label_1,0.804248512
+face with thermometer,label_1,0.809381962
+woman curly haired medium dark skin tone,label_1,0.814146161
+woman curly haired dark skin tone,label_1,0.802864552
+woman white haired,label_1,0.813912749
+woman white haired light skin tone,label_1,0.718708992
+woman white haired medium light skin tone,label_1,0.755723119
+woman white haired medium skin tone,label_1,0.753085554
+woman white haired medium dark skin tone,label_1,0.776298702
+woman white haired dark skin tone,label_1,0.75723511
+woman bald,label_1,0.644663811
+woman bald light skin tone,label_1,0.786516488
+face with head bandage,label_1,0.724774063
+woman bald medium light skin tone,label_1,0.793330848
+woman bald medium skin tone,label_1,0.783249438
+woman bald medium dark skin tone,label_1,0.806869268
+woman bald dark skin tone,label_1,0.80483371
+older adult,label_1,0.80098933
+older adult,label_1,0.80098933
+older adult,label_1,0.80098933
+older adult,label_1,0.80098933
+older adult,label_1,0.80098933
+older adult,label_1,0.80098933
+nauseated face,label_0,0.798933148
+older man,label_1,0.734386027
+older man,label_1,0.734386027
+older man,label_1,0.734386027
+older man,label_1,0.734386027
+older man,label_1,0.734386027
+older man,label_1,0.734386027
+older woman,label_1,0.788901925
+older woman,label_1,0.788901925
+older woman,label_1,0.788901925
+older woman,label_1,0.788901925
+smiling face with open mouth and cold sweat,label_1,0.618592322
+face with open mouth vomiting,label_0,0.837180316
+older woman,label_1,0.788901925
+older woman,label_1,0.788901925
+person frowning,label_0,0.629471123
+person frowning,label_0,0.629471123
+person frowning,label_0,0.629471123
+person frowning,label_0,0.629471123
+person frowning,label_0,0.629471123
+person frowning,label_0,0.629471123
+man frowning,label_0,0.708896518
+man frowning type 1 2,label_0,0.759920537
+sneezing face,label_0,0.587827504
+man frowning type 3,label_0,0.783537686
+man frowning type 4,label_0,0.755164564
+man frowning type 6,label_0,0.794486523
+man frowning type 5,label_0,0.804344296
+woman frowning,label_0,0.587875783
+woman frowning type 1 2,label_0,0.669975758
+woman frowning type 3,label_0,0.712466478
+woman frowning type 4,label_0,0.661046147
+woman frowning type 5,label_0,0.743865907
+woman frowning type 6,label_0,0.723667383
+overheated face,label_2,0.475278676
+person with pouting face,label_1,0.648975134
+person with pouting face,label_1,0.648975134
+person with pouting face,label_1,0.648975134
+person with pouting face,label_1,0.648975134
+person with pouting face,label_1,0.648975134
+person with pouting face,label_1,0.648975134
+man pouting,label_1,0.665523052
+man pouting type 1 2,label_1,0.59493959
+man pouting type 3,label_1,0.628752172
+man pouting type 4,label_1,0.651708841
+freezing face,label_2,0.540321589
+man pouting type 5,label_1,0.59435153
+man pouting type 6,label_1,0.630377054
+woman pouting,label_1,0.507514536
+woman pouting type 1 2,label_1,0.543762922
+woman pouting type 3,label_1,0.524892271
+woman pouting type 4,label_1,0.577543437
+woman pouting type 5,label_1,0.523217678
+woman pouting type 6,label_1,0.557673156
+face with no good gesture,label_0,0.599850416
+face with no good gesture,label_0,0.599850416
+face with uneven eyes and wavy mouth,label_1,0.544696331
+face with no good gesture,label_0,0.599850416
+face with no good gesture,label_0,0.599850416
+face with no good gesture,label_0,0.599850416
+face with no good gesture,label_0,0.599850416
+man gesturing not ok,label_0,0.903839529
+man gesturing not ok type 1 2,label_0,0.883067608
+man gesturing not ok type 3,label_0,0.864953339
+man gesturing not ok type 4,label_0,0.872671068
+man gesturing not ok type 5,label_0,0.887688637
+man gesturing not ok type 6,label_0,0.877055228
+dizzy face,label_1,0.617414296
+woman gesturing not ok,label_0,0.894659102
+woman gesturing not ok type 1 2,label_0,0.858617067
+woman gesturing not ok type 3,label_0,0.842233717
+woman gesturing not ok type 4,label_0,0.847970307
+woman gesturing not ok type 5,label_0,0.87450093
+woman gesturing not ok type 6,label_0,0.859941483
+face with ok gesture,label_1,0.654439688
+face with ok gesture,label_1,0.654439688
+face with ok gesture,label_1,0.654439688
+face with ok gesture,label_1,0.654439688
+shocked face with exploding head,label_0,0.671444178
+face with ok gesture,label_1,0.654439688
+face with ok gesture,label_1,0.654439688
+man gesturing ok,label_1,0.672815204
+man gesturing ok type 1 2,label_1,0.739908397
+man gesturing ok type 3,label_1,0.754465103
+man gesturing ok type 4,label_1,0.795683682
+man gesturing ok type 5,label_1,0.791364968
+man gesturing ok type 6,label_1,0.798363924
+woman gesturing ok,label_1,0.759593427
+woman gesturing ok type 1 2,label_1,0.779772282
+face with cowboy hat,label_1,0.819838405
+woman gesturing ok type 3,label_1,0.784974158
+woman gesturing ok type 4,label_1,0.835707426
+woman gesturing ok type 5,label_1,0.824331284
+woman gesturing ok type 6,label_1,0.82770294
+information desk person,label_1,0.801437736
+information desk person,label_1,0.801437736
+information desk person,label_1,0.801437736
+information desk person,label_1,0.801437736
+information desk person,label_1,0.801437736
+information desk person,label_1,0.801437736
+face with party horn and party hat,label_1,0.761999428
+man tipping hand,label_1,0.814930379
+man tipping hand type 1 2,label_1,0.817906022
+man tipping hand type 3,label_1,0.824275732
+man tipping hand type 4,label_1,0.825870514
+man tipping hand type 5,label_1,0.803315938
+man tipping hand type 6,label_1,0.831342876
+woman tipping hand,label_1,0.840144396
+woman tipping hand type 1 2,label_1,0.830688477
+woman tipping hand type 3,label_1,0.825393975
+woman tipping hand type 4,label_1,0.84075129
+smiling face with sunglasses,label_2,0.575203598
+woman tipping hand type 5,label_1,0.805853784
+woman tipping hand type 6,label_1,0.841416836
+man raising hand,label_1,0.805418015
+man raising hand type 1 2,label_1,0.846974373
+man raising hand type 3,label_1,0.8636114
+man raising hand type 4,label_1,0.86929059
+man raising hand type 5,label_1,0.851544619
+man raising hand type 6,label_1,0.87226218
+happy person raising one hand,label_2,0.829826236
+happy person raising one hand,label_2,0.829826236
+rolling on the floor laughing,label_1,0.497169167
+nerd face,label_1,0.619774103
+happy person raising one hand,label_2,0.829826236
+happy person raising one hand,label_2,0.829826236
+happy person raising one hand,label_2,0.829826236
+happy person raising one hand,label_2,0.829826236
+woman raising hand,label_1,0.841113985
+woman raising hand type 1 2,label_1,0.864146233
+woman raising hand type 3,label_1,0.877796352
+woman raising hand type 4,label_1,0.88799721
+woman raising hand type 5,label_1,0.86860615
+woman raising hand type 6,label_1,0.887058318
+face with monocle,label_1,0.766468406
+person bowing deeply,label_1,0.771333158
+person bowing deeply,label_1,0.771333158
+person bowing deeply,label_1,0.771333158
+person bowing deeply,label_1,0.771333158
+person bowing deeply,label_1,0.771333158
+person bowing deeply,label_1,0.771333158
+man bowing deeply,label_1,0.775308907
+man bowing deeply type 1 2,label_1,0.866948545
+man bowing deeply type 3,label_1,0.86397624
+man bowing deeply type 4,label_1,0.874692857
+confused face,label_0,0.526134551
+man bowing deeply type 5,label_1,0.853141546
+man bowing deeply type 6,label_1,0.870623946
+woman bowing deeply,label_1,0.758606434
+woman bowing deeply type 1 2,label_1,0.885173619
+woman bowing deeply type 3,label_1,0.884301424
+woman bowing deeply type 4,label_1,0.893247962
+woman bowing deeply type 5,label_1,0.879025757
+woman bowing deeply type 6,label_1,0.889425457
+face palm,label_1,0.676967502
+face palm,label_1,0.676967502
+worried face,label_0,0.618330061
+face palm,label_1,0.676967502
+face palm,label_1,0.676967502
+face palm,label_1,0.676967502
+face palm,label_1,0.676967502
+man facepalming,label_1,0.74266994
+man facepalming type 1 2,label_1,0.725331366
+man facepalming type 3,label_1,0.752702832
+man facepalming type 4,label_1,0.758264899
+man facepalming type 5,label_1,0.69579339
+man facepalming type 6,label_1,0.74812746
+slightly frowning face,label_1,0.517242074
+woman facepalming,label_1,0.745799422
+woman facepalming type 1 2,label_1,0.706448019
+woman facepalming type 3,label_1,0.729958057
+woman facepalming type 4,label_1,0.742089272
+woman facepalming type 5,label_1,0.667713642
+woman facepalming type 6,label_1,0.723591685
+shrug,label_1,0.574106097
+shrug,label_1,0.574106097
+shrug,label_1,0.574106097
+shrug,label_1,0.574106097
+white frowning face,label_1,0.495927155
+shrug,label_1,0.574106097
+shrug,label_1,0.574106097
+man shrugging,label_1,0.764644384
+man shrugging type 1 2,label_1,0.69386512
+man shrugging type 3,label_1,0.723862052
+man shrugging type 4,label_1,0.74534291
+man shrugging type 5,label_1,0.677793562
+man shrugging type 6,label_1,0.710961699
+woman shrugging,label_1,0.783828139
+woman shrugging type 1 2,label_1,0.68266499
+face with open mouth,label_1,0.6783517
+woman shrugging type 3,label_1,0.696174681
+woman shrugging type 4,label_1,0.726138473
+woman shrugging type 5,label_1,0.657194078
+woman shrugging type 6,label_1,0.688354969
+male health worker,label_1,0.814265013
+male health worker type 1 2,label_1,0.78383255
+male health worker type 3,label_1,0.73879844
+male health worker type 4,label_1,0.750059187
+male health worker type 5,label_1,0.713634849
+male health worker type 6,label_1,0.755974472
+hushed face,label_1,0.691970706
+female health worker,label_1,0.838365555
+female health worker type 1 2,label_1,0.804085076
+female health worker type 3,label_1,0.782982171
+female health worker type 4,label_1,0.787027478
+female health worker type 5,label_1,0.769297242
+male student,label_1,0.686307669
+male student type 1 2,label_1,0.755735993
+male student type 3,label_1,0.720761359
+male student type 4,label_1,0.724516571
+male student type 5,label_1,0.706131101
+astonished face,label_1,0.68651855
+male student type 6,label_1,0.741813183
+female student,label_1,0.719198287
+female student type 1 2,label_1,0.772960067
+female student type 3,label_1,0.755974472
+female student type 4,label_1,0.752318859
+female student type 5,label_1,0.744269907
+female student type 6,label_1,0.768129468
+male teacher,label_1,0.70575887
+male teacher type 1 2,label_1,0.748289466
+male teacher type 3,label_1,0.678639829
+flushed face,label_1,0.712235212
+male teacher type 4,label_1,0.689713538
+male teacher type 5,label_1,0.66238451
+male teacher type 6,label_1,0.710371137
+female teacher,label_1,0.73640734
+female teacher type 1 2,label_1,0.783274472
+female teacher type 3,label_1,0.75544858
+female teacher type 4,label_1,0.759303987
+female teacher type 5,label_1,0.737628102
+female teacher type 6,label_1,0.767083704
+male judge,label_1,0.653377414
+face with tears of joy,label_2,0.883640349
+face with pleading eyes,label_1,0.714354813
+male judge type 1 2,label_1,0.692992568
+male judge type 3,label_1,0.596595407
+male judge type 4,label_1,0.634112895
+male judge type 5,label_1,0.571905315
+male judge type 6,label_1,0.635021925
+female judge,label_1,0.713192105
+female judge type 1 2,label_1,0.726362526
+female judge type 3,label_1,0.657206059
+female judge type 4,label_1,0.691445887
+female judge type 5,label_1,0.6308254
+frowning face with open mouth,label_0,0.489547729
+female judge type 6,label_1,0.673383594
+male farmer,label_1,0.670143366
+male farmer type 1 2,label_1,0.759728968
+male farmer type 3,label_1,0.710879743
+male farmer type 4,label_1,0.710630774
+male farmer type 5,label_1,0.671945453
+male farmer type 6,label_1,0.712754965
+female farmer,label_1,0.76265347
+female farmer type 1 2,label_1,0.813069582
+female farmer type 3,label_1,0.799350023
+anguished face,label_1,0.601266205
+female farmer type 4,label_1,0.791043401
+female farmer type 5,label_1,0.776894391
+female farmer type 6,label_1,0.791534781
+male cook,label_1,0.667841971
+male cook type 1 2,label_1,0.783728838
+male cook type 3,label_1,0.744066715
+male cook type 4,label_1,0.750692129
+male cook type 5,label_1,0.730042577
+male cook type 6,label_1,0.761005819
+female cook,label_1,0.683675289
+fearful face,label_0,0.845104158
+female cook type 1 2,label_1,0.808738768
+female cook type 3,label_1,0.79693532
+female cook type 4,label_1,0.790710926
+female cook type 5,label_1,0.782051206
+female cook type 6,label_1,0.802665651
+male mechanic,label_1,0.660421848
+male mechanic type 1 2,label_1,0.761927962
+male mechanic type 3,label_1,0.729416788
+male mechanic type 4,label_1,0.732725263
+male mechanic type 5,label_1,0.711631119
+face with open mouth and cold sweat,label_1,0.577596247
+male mechanic type 6,label_1,0.735150874
+female mechanic,label_1,0.689690232
+female mechanic type 1 2,label_1,0.79924804
+female mechanic type 3,label_1,0.78384465
+female mechanic type 4,label_1,0.772618353
+female mechanic type 5,label_1,0.766455173
+female mechanic type 6,label_1,0.781536222
+male factory worker,label_1,0.516787529
+male factory worker type 1 2,label_1,0.570504665
+male factory worker type 3,label_1,0.490922928
+disappointed but relieved face,label_1,0.514079452
+male factory worker type 4,label_1,0.523555696
+male factory worker type 5,label_0,0.508411527
+male factory worker type 6,label_1,0.531512499
+female factory worker,label_1,0.707261086
+female factory worker type 1 2,label_1,0.707728684
+female factory worker type 3,label_1,0.650793791
+female factory worker type 4,label_1,0.678425848
+female factory worker type 5,label_1,0.630748928
+female factory worker type 6,label_1,0.684293687
+male office worker,label_1,0.755821168
+crying face,label_0,0.625596881
+male office worker type 1 2,label_1,0.776706874
+male office worker type 3,label_1,0.732084751
+male office worker type 4,label_1,0.742574334
+male office worker type 5,label_1,0.712933958
+male office worker type 6,label_1,0.740862489
+female office worker,label_1,0.800377309
+female office worker type 1 2,label_1,0.817198873
+female office worker type 3,label_1,0.805475116
+female office worker type 4,label_1,0.804890454
+female office worker type 5,label_1,0.790706933
+loudly crying face,label_0,0.596058905
+female office worker type 6,label_1,0.805114508
+male scientist,label_1,0.712473989
+male scientist type 1 2,label_1,0.760678232
+male scientist type 3,label_1,0.718629062
+male scientist type 4,label_1,0.739494324
+male scientist type 5,label_1,0.694567919
+male scientist type 6,label_1,0.740175188
+female scientist,label_1,0.780319035
+female scientist type 1 2,label_1,0.806248903
+female scientist type 3,label_1,0.789758265
+face screaming in fear,label_0,0.796698034
+female scientist type 4,label_1,0.810859323
+female scientist type 5,label_1,0.785339057
+female scientist type 6,label_1,0.807690859
+male technologist,label_1,0.684420109
+male technologist type 1 2,label_1,0.760365129
+male technologist type 3,label_1,0.745136678
+male technologist type 4,label_1,0.748052418
+male technologist type 5,label_1,0.723042607
+male technologist type 6,label_1,0.755413115
+female technologist,label_1,0.729068696
+confounded face,label_1,0.661021292
+female technologist type 1 2,label_1,0.79622525
+female technologist type 3,label_1,0.790675759
+female technologist type 4,label_1,0.789929569
+female technologist type 5,label_1,0.773194075
+female technologist type 6,label_1,0.793641627
+male singer,label_1,0.813123643
+male singer type 1 2,label_1,0.842193246
+male singer type 3,label_1,0.815355957
+male singer type 4,label_1,0.832235932
+male singer type 5,label_1,0.807922781
+slightly smiling face,label_2,0.755673885
+persevering face,label_2,0.646319985
+male singer type 6,label_1,0.833433568
+female singer,label_1,0.810285926
+female singer type 1 2,label_1,0.871622682
+female singer type 3,label_1,0.867148578
+female singer type 4,label_1,0.866449952
+female singer type 5,label_1,0.855968952
+female singer type 6,label_1,0.868940651
+male artist,label_1,0.748273313
+male artist type 1 2,label_1,0.822644413
+male artist type 3,label_1,0.800802588
+disappointed face,label_0,0.792907
+male artist type 4,label_1,0.80489248
+male artist type 5,label_1,0.782217324
+male artist type 6,label_1,0.802860081
+female artist,label_1,0.787928462
+female artist type 1 2,label_1,0.860470951
+female artist type 3,label_1,0.858587205
+female artist type 4,label_1,0.853122294
+female artist type 5,label_1,0.839371502
+female artist type 6,label_1,0.855505526
+male pilot,label_1,0.691208243
+face with cold sweat,label_1,0.661573052
+male pilot type 1 2,label_1,0.784232497
+male pilot type 3,label_1,0.765161157
+male pilot type 4,label_1,0.767442048
+male pilot type 5,label_1,0.75883466
+male pilot type 6,label_1,0.782310426
+female pilot,label_1,0.728077829
+female pilot type 1 2,label_1,0.807958543
+female pilot type 3,label_1,0.810500085
+female pilot type 4,label_1,0.798322797
+female pilot type 5,label_1,0.802736521
+weary face,label_1,0.523786366
+female pilot type 6,label_1,0.81654942
+male astronaut,label_1,0.77700907
+male astronaut type 1 2,label_1,0.819742978
+male astronaut type 3,label_1,0.800595403
+male astronaut type 4,label_1,0.818920076
+male astronaut type 5,label_1,0.795602918
+male astronaut type 6,label_1,0.826664686
+female astronaut,label_1,0.810797095
+female astronaut type 1 2,label_1,0.845454156
+female astronaut type 3,label_1,0.837420702
+tired face,label_0,0.659681618
+female astronaut type 4,label_1,0.84590739
+female astronaut type 5,label_1,0.833925784
+female astronaut type 6,label_1,0.852097273
+male firefighter,label_1,0.723572791
+male firefighter type 1 2,label_1,0.773980498
+male firefighter type 3,label_1,0.773197234
+male firefighter type 4,label_1,0.768994451
+male firefighter type 5,label_1,0.741368413
+male firefighter type 6,label_1,0.773385167
+female firefighter,label_1,0.734955311
+face with look of triumph,label_2,0.718500435
+female firefighter type 1 2,label_1,0.800297916
+female firefighter type 3,label_1,0.810522437
+female firefighter type 4,label_1,0.798326015
+female firefighter type 5,label_1,0.788592756
+female firefighter type 6,label_1,0.805340767
+police officer,label_1,0.585073709
+police officer,label_1,0.585073709
+police officer,label_1,0.585073709
+police officer,label_1,0.585073709
+police officer,label_1,0.585073709
+pouting face,label_1,0.676287293
+police officer,label_1,0.585073709
+male police officer,label_1,0.637456238
+male police officer type 1 2,label_1,0.738120794
+male police officer type 3,label_1,0.663992584
+male police officer type 4,label_1,0.695236623
+male police officer type 5,label_1,0.632466376
+male police officer type 6,label_1,0.678039551
+female police officer,label_1,0.746090651
+female police officer type 1 2,label_1,0.797196686
+female police officer type 3,label_1,0.774626315
+angry face,label_0,0.70176506
+female police officer type 4,label_1,0.781413198
+female police officer type 5,label_1,0.7411834
+female police officer type 6,label_1,0.768426359
+sleuth or spy,label_1,0.661232233
+sleuth or spy,label_1,0.661232233
+sleuth or spy,label_1,0.661232233
+sleuth or spy,label_1,0.661232233
+sleuth or spy,label_1,0.661232233
+sleuth or spy,label_1,0.661232233
+male sleuth,label_1,0.50971967
+serious face with symbols covering mouth,label_1,0.751162291
+male sleuth type 1 2,label_1,0.660992861
+male sleuth type 3,label_1,0.686585486
+male sleuth type 4,label_1,0.693522871
+male sleuth type 5,label_1,0.613842368
+male sleuth type 6,label_1,0.63731575
+female sleuth,label_1,0.623835504
+female sleuth type 1 2,label_1,0.726925433
+female sleuth type 3,label_1,0.762718797
+female sleuth type 4,label_1,0.764590144
+female sleuth type 5,label_1,0.700355351
+smiling face with horns,label_1,0.638818026
+female sleuth type 6,label_1,0.717045784
+guardsman,label_1,0.584245563
+guardsman,label_1,0.584245563
+guardsman,label_1,0.584245563
+guardsman,label_1,0.584245563
+guardsman,label_1,0.584245563
+guardsman,label_1,0.584245563
+male guard,label_1,0.598816156
+male guard type 1 2,label_1,0.730816245
+male guard type 3,label_1,0.722164094
+upside down face,label_1,0.651639879
+imp,label_1,0.452855051
+male guard type 4,label_1,0.701315284
+male guard type 5,label_1,0.693740785
+male guard type 6,label_1,0.723334312
+female guard,label_1,0.605608404
+female guard type 1 2,label_1,0.731410086
+female guard type 3,label_1,0.716345727
+female guard type 4,label_1,0.703490674
+female guard type 5,label_1,0.70243901
+female guard type 6,label_1,0.727192342
+construction worker,label_1,0.648509681
+skull,label_0,0.49376139
+construction worker,label_1,0.648509681
+construction worker,label_1,0.648509681
+construction worker,label_1,0.648509681
+construction worker,label_1,0.648509681
+construction worker,label_1,0.648509681
+male construction worker,label_1,0.686436713
+male construction worker type 1 2,label_1,0.732375503
+male construction worker type 3,label_1,0.672116876
+male construction worker type 4,label_1,0.70003444
+male construction worker type 5,label_1,0.667083621
+skull and crossbones,label_1,0.60484314
+male construction worker type 6,label_1,0.697380781
+female construction worker,label_1,0.776695907
+female construction worker type 1 2,label_1,0.791728795
+female construction worker type 3,label_1,0.761489093
+female construction worker type 4,label_1,0.774399757
+female construction worker type 5,label_1,0.755704641
+female construction worker type 6,label_1,0.772170305
+prince,label_1,0.650525689
+prince,label_1,0.650525689
+prince,label_1,0.650525689
+pile of poo,label_0,0.801785588
+prince,label_1,0.650525689
+prince,label_1,0.650525689
+prince,label_1,0.650525689
+princess,label_1,0.712486327
+princess,label_1,0.712486327
+princess,label_1,0.712486327
+princess,label_1,0.712486327
+princess,label_1,0.712486327
+princess,label_1,0.712486327
+man with turban,label_1,0.753330529
+clown face,label_0,0.912966847
+man with turban,label_1,0.753330529
+man with turban,label_1,0.753330529
+man with turban,label_1,0.753330529
+man with turban,label_1,0.753330529
+man with turban,label_1,0.753330529
+man wearing turban,label_1,0.717051685
+man wearing turban type 1 2,label_1,0.724736273
+man wearing turban type 3,label_1,0.718109429
+man wearing turban type 4,label_1,0.743104637
+man wearing turban type 5,label_1,0.664901316
+japanese ogre,label_1,0.677419841
+man wearing turban type 6,label_1,0.725344777
+woman wearing turban,label_1,0.741681159
+woman wearing turban type 1 2,label_1,0.731852055
+woman wearing turban type 3,label_1,0.711407959
+woman wearing turban type 4,label_1,0.734499395
+woman wearing turban type 5,label_1,0.656708062
+woman wearing turban type 6,label_1,0.72097981
+man with gua pi mao,label_1,0.812191188
+man with gua pi mao,label_1,0.812191188
+man with gua pi mao,label_1,0.812191188
+japanese goblin,label_1,0.673949838
+man with gua pi mao,label_1,0.812191188
+man with gua pi mao,label_1,0.812191188
+man with gua pi mao,label_1,0.812191188
+person with headscarf,label_1,0.775073469
+person with headscarf,label_1,0.775073469
+person with headscarf,label_1,0.775073469
+person with headscarf,label_1,0.775073469
+person with headscarf,label_1,0.775073469
+person with headscarf,label_1,0.775073469
+man in tuxedo,label_1,0.768857956
+ghost,label_1,0.570700288
+man in tuxedo,label_1,0.768857956
+man in tuxedo,label_1,0.768857956
+man in tuxedo,label_1,0.768857956
+man in tuxedo,label_1,0.768857956
+man in tuxedo,label_1,0.768857956
+bride with veil,label_1,0.824061334
+bride with veil,label_1,0.824061334
+bride with veil,label_1,0.824061334
+bride with veil,label_1,0.824061334
+bride with veil,label_1,0.824061334
+extraterrestrial alien,label_1,0.660104394
+bride with veil,label_1,0.824061334
+pregnant woman,label_1,0.505426407
+pregnant woman,label_1,0.505426407
+pregnant woman,label_1,0.505426407
+pregnant woman,label_1,0.505426407
+pregnant woman,label_1,0.505426407
+pregnant woman,label_1,0.505426407
+breast feeding,label_1,0.611933887
+breast feeding,label_1,0.611933887
+breast feeding,label_1,0.611933887
+alien monster,label_0,0.601302683
+breast feeding,label_1,0.611933887
+breast feeding,label_1,0.611933887
+breast feeding,label_1,0.611933887
+baby angel,label_2,0.767250538
+baby angel,label_2,0.767250538
+baby angel,label_2,0.767250538
+baby angel,label_2,0.767250538
+baby angel,label_2,0.767250538
+baby angel,label_2,0.767250538
+father christmas,label_1,0.650914669
